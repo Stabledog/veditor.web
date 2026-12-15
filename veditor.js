@@ -1,7 +1,7 @@
-import { t as e } from "./rolldown-runtime-CGnMp29N.js";
-import { $ as t, A as n, At as r, B as i, Bt as a, Ct as o, D as s, Dt as c, E as l, Et as u, G as d, Gt as f, H as p, Ht as m, I as h, It as g, J as _, L as v, Lt as y, M as b, Mt as x, N as S, O as C, Ot as w, P as T, Pt as E, Q as D, R as ee, Rt as O, S as te, St as k, T as ne, Tt as re, U as A, Ut as ie, V as j, Vt as ae, W as M, Wt as oe, X as N, Y as P, Z as se, _ as ce, _t as le, a as ue, at as de, bt as fe, c as pe, d as me, dt as he, et as F, f as ge, ft as _e, g as ve, ht as ye, it as be, j as xe, jt as Se, k as Ce, kt as we, l as I, lt as Te, mt as Ee, nt as De, o as L, ot as Oe, p as R, pt as ke, q as Ae, rt as je, st as Me, tt as z, u as Ne, ut as B, vt as V, w as Pe, wt as Fe, x as H, y as Ie, yt as Le, z as Re, zt as ze } from "./dist-DSikoWZV.js";
-import { i as Be, n as Ve, o as He, r as Ue, t as We } from "./dist-BKhSGOBA.js";
-import { n as Ge, r as Ke } from "./dist-CFNogxbL.js";
+import { t as e } from "./rolldown-runtime-BMBA7GOT.js";
+import { $ as t, A as n, At as r, B as i, Bt as a, Ct as o, D as s, Dt as c, E as l, Et as u, G as d, Gt as f, H as p, Ht as m, I as h, It as g, J as _, L as v, Lt as y, M as b, Mt as x, N as S, O as C, Ot as w, P as T, Pt as E, Q as D, R as ee, Rt as O, S as te, St as k, T as ne, Tt as re, U as A, Ut as ie, V as j, Vt as ae, W as M, Wt as oe, X as N, Y as P, Z as se, _ as ce, _t as le, a as ue, at as de, bt as fe, c as pe, d as me, dt as he, et as F, f as ge, ft as _e, g as ve, ht as ye, it as be, j as xe, jt as Se, k as Ce, kt as we, l as I, lt as Te, mt as Ee, nt as De, o as L, ot as Oe, p as R, pt as ke, q as Ae, rt as je, st as Me, tt as z, u as Ne, ut as B, vt as V, w as Pe, wt as Fe, x as H, y as Ie, yt as Le, z as Re, zt as ze } from "./dist-CerHWlbE.js";
+import { i as Be, n as Ve, o as He, r as Ue, t as We } from "./dist-MIz4uex2.js";
+import { n as Ge, r as Ke } from "./dist-D0DVmSi1.js";
 // node_modules/@replit/codemirror-vim-core/vim.js
 function qe(e) {
 	var t = e.Pos;
@@ -2162,7 +2162,7 @@ function qe(e) {
 					var y = A.jumpList, b = y.cachedCursor;
 					b ? (et(e, b, v), delete y.cachedCursor) : et(e, d, v);
 				}
-				v instanceof Array ? (g = v[0], h = v[1]) : h = v, h ||= z(d), r.visualMode ? (r.visualBlock && h.ch === Infinity || (h = L(e, h, p)), g &&= L(e, g), g ||= m, u.anchor = g, u.head = h, Ge(e), ut(e, r, "<", B(g, h) ? g : h), ut(e, r, ">", B(g, h) ? h : g)) : s || (h = L(e, h, p), e.setCursor(h.line, h.ch));
+				v instanceof Array ? (g = v[0], h = v[1]) : h = v, h ||= z(d), r.visualMode ? (r.visualBlock && h.ch === 1e400 || (h = L(e, h, p)), g &&= L(e, g), g ||= m, u.anchor = g, u.head = h, Ge(e), ut(e, r, "<", B(g, h) ? g : h), ut(e, r, ">", B(g, h) ? h : g)) : s || (h = L(e, h, p), e.setCursor(h.line, h.ch));
 			}
 			if (s) {
 				if (c.lastSel) {
@@ -2225,7 +2225,7 @@ function qe(e) {
 			return new t(i, Ze(e.getLine(i)));
 		},
 		expandToLine: function(e, n, r) {
-			return new t(n.line + r.repeat - 1, Infinity);
+			return new t(n.line + r.repeat - 1, 1e400);
 		},
 		findNext: function(e, t, n) {
 			var r = vt(e), i = r.getQuery();
@@ -2344,8 +2344,8 @@ function qe(e) {
 			return ot(e, t, n.repeat, !!n.forward, !!n.wordEnd, !!n.bigWord);
 		},
 		moveTillCharacter: function(e, t, n) {
-			var r = n.repeat, i = ct(e, r, n.forward, n.selectedCharacter, t), a = n.forward ? -1 : 1;
-			return tt(a, n), i ? (i.ch += a, i) : null;
+			var r = ct(e, n.repeat, n.forward, n.selectedCharacter, t), i = n.forward ? -1 : 1;
+			return tt(i, n), r ? (r.ch += i, r) : null;
 		},
 		moveToCharacter: function(e, t, n) {
 			var r = n.repeat;
@@ -2670,7 +2670,7 @@ function qe(e) {
 				a.ch = H(e, a.line) - 1;
 			} else {
 				var s = Math.max(n.repeat, 2);
-				i = e.getCursor(), a = L(e, new t(i.line + s - 1, Infinity));
+				i = e.getCursor(), a = L(e, new t(i.line + s - 1, 1e400));
 			}
 			for (var c = 0, l = i.line; l < a.line; l++) {
 				c = H(e, i.line);
@@ -3228,8 +3228,8 @@ function qe(e) {
 		return i && !a ? (p || m.from == s.ch && m.line == s.line || (h = c.pop()), h && new t(h.line, h.from)) : i && a ? h && new t(h.line, h.to - 1) : !i && a ? (p || m.to == s.ch && m.line == s.line || (h = c.pop()), h && new t(h.line, h.to)) : h && new t(h.line, h.from);
 	}
 	function st(e, n, r, i, a) {
-		var o = new t(n.line + r.repeat - 1, Infinity), s = e.clipPos(o);
-		return s.ch--, a || (i.lastHPos = Infinity, i.lastHSPos = e.charCoords(s, "div").left), o;
+		var o = new t(n.line + r.repeat - 1, 1e400), s = e.clipPos(o);
+		return s.ch--, a || (i.lastHPos = 1e400, i.lastHSPos = e.charCoords(s, "div").left), o;
 	}
 	function ct(e, n, r, i, a) {
 		if (i) {
@@ -3242,8 +3242,7 @@ function qe(e) {
 		}
 	}
 	function lt(e, n) {
-		var r = e.getCursor().line;
-		return L(e, new t(r, n - 1));
+		return L(e, new t(e.getCursor().line, n - 1));
 	}
 	function ut(e, t, n, r) {
 		(T(n, m) || g.test(n)) && (t.marks[n] && t.marks[n].clear(), t.marks[n] = e.setBookmark(r));
@@ -3763,7 +3762,7 @@ function qe(e) {
 			i.visualMode && Je(t);
 			var l, u;
 			if (!c.commandName) c.line !== void 0 && (u = "move");
-			else if (l = this.matchCommand_(c.commandName), l) {
+			else if (l = this.matchCommand_(c.commandName)) {
 				if (u = l.name, l.excludeFromCommandHistory && a.setText(o), this.parseCommandArgs_(s, c, l), l.type == "exToKey") {
 					ce(t, l.toKeys || "", l);
 					return;
@@ -4127,7 +4126,7 @@ function qe(e) {
 			if (o ||= A.lastSubstituteReplacePart, o === void 0) U(e, "No previous substitute regular expression");
 			else {
 				var f = vt(e).getQuery(), p = n.line === void 0 ? e.getCursor().line : n.line, m = n.lineEnd || p;
-				p == e.firstLine() && m == e.lastLine() && (m = Infinity), l && (p = m, m = p + l - 1);
+				p == e.firstLine() && m == e.lastLine() && (m = 1e400), l && (p = m, m = p + l - 1);
 				var h = L(e, new t(p, 0)), g = e.getSearchCursor(f, h);
 				Kt(e, u, d, p, m, g, f, o, n.callback);
 			}
@@ -4393,11 +4392,7 @@ function qe(e) {
 			a ? xe.processAction(e, t, a) : xe.evalInput(e, t);
 		}
 		function c(n) {
-			if (i.lastInsertModeChanges.changes.length > 0) {
-				n = t.lastEditActionCommand ? n : 1;
-				var r = i.lastInsertModeChanges;
-				ln(e, r.changes, n);
-			}
+			i.lastInsertModeChanges.changes.length > 0 && (n = t.lastEditActionCommand ? n : 1, ln(e, i.lastInsertModeChanges.changes, n));
 		}
 		if (t.inputState = t.lastEditInputState, a && a.interlaceInsertRepeat) for (var l = 0; l < n; l++) s(), c(1);
 		else r || s(), c(n);
@@ -4585,12 +4580,15 @@ var Xe = {
 			let e = this.re.lastIndex = this.matchPos - this.flat.from, t = this.re.exec(this.flat.text);
 			if (t && !t[0] && t.index == e && (this.re.lastIndex = e + 1, t = this.re.exec(this.flat.text)), t) {
 				let e = this.flat.from + t.index, n = e + t[0].length;
-				if ((this.flat.to >= this.to || t.index + t[0].length <= this.flat.text.length - 10) && (!this.test || this.test(e, n, t))) return this.value = {
-					from: e,
-					to: n,
-					precise: !0,
-					match: t
-				}, this.matchPos = rt(this.text, n + +(e == n)), this;
+				if (this.flat.to >= this.to || t.index + t[0].length <= this.flat.text.length - 10) {
+					if (this.matchPos = rt(this.text, n + +(e == n)), this.test && !this.test(e, n, t)) continue;
+					return this.value = {
+						from: e,
+						to: n,
+						precise: !0,
+						match: t
+					}, this;
+				}
 			}
 			if (this.flat.to == this.to) return this.done = !0, this;
 			this.flat = et.get(this.text, this.flat.from, this.chunkEnd(this.flat.from + this.flat.text.length * 2));
@@ -4777,7 +4775,7 @@ function xt(e, t, n, r) {
 	return e.wholeWord && (i = St(t.doc, t.charCategorizer(t.selection.main.head))), e.test && (i = bt(e.test, t, i)), new Ye(t.doc, e.unquoted, n, r, e.caseSensitive ? void 0 : (e) => e.toLowerCase(), i);
 }
 function St(e, t) {
-	return (n, r, i, a) => ((a > n || a + i.length < r) && (a = Math.max(0, n - 2), i = e.sliceString(a, Math.min(e.length, r + 2))), (t(Et(i, n - a)) != u.Word || t(Dt(i, n - a)) != u.Word) && (t(Dt(i, r - a)) != u.Word || t(Et(i, r - a)) != u.Word));
+	return (n, r, i, a) => ((a >= n || a + i.length <= r) && (a = Math.max(0, n - 2), i = e.sliceString(a, Math.min(e.length, r + 2))), (t(Et(i, n - a)) != u.Word || t(Dt(i, n - a)) != u.Word) && (t(Dt(i, r - a)) != u.Word || t(Et(i, r - a)) != u.Word));
 }
 var Ct = class extends yt {
 	constructor(e) {
@@ -5306,11 +5304,11 @@ function fn(e, t, n = t.selection.ranges) {
 }
 function pn(e, t, n = t.selection.ranges) {
 	let r = [], i = -1;
-	ranges: for (let { from: e, to: a } of n) {
+	e: for (let { from: e, to: a } of n) {
 		let n = r.length, o = 1e9, s;
 		for (let n = e; n <= a;) {
 			let c = t.doc.lineAt(n);
-			if (s == null && (s = cn(t, c.from).line, !s)) continue ranges;
+			if (s == null && (s = cn(t, c.from).line, !s)) continue e;
 			if (c.from > i && (e == a || a > c.from)) {
 				i = c.from;
 				let e = /^\s*/.exec(c.text)[0].length, t = e == c.length, n = c.text.slice(e, e + s.length) == s ? e : -1;
@@ -6423,8 +6421,8 @@ var Li = {
 		return Oi(this.cm6.state.doc, e);
 	}
 	foldCode(e) {
-		let t = this.cm6, n = t.state.selection.ranges, r = this.cm6.state.doc, i = Di(r, e), a = w.create([w.range(i, i)], 0).ranges;
-		t.state.selection.ranges = a, H(t), t.state.selection.ranges = n;
+		let t = this.cm6, n = t.state.selection.ranges, r = Di(this.cm6.state.doc, e), i = w.create([w.range(r, r)], 0).ranges;
+		t.state.selection.ranges = i, H(t), t.state.selection.ranges = n;
 	}
 	firstLine() {
 		return 0;
@@ -7331,7 +7329,7 @@ var ga = class e {
 		return new e(t, n, r, o, a, [], []);
 	}
 	constructor(e, t, n, r, i, a, o) {
-		this.type = e, this.value = t, this.from = n, this.hash = r, this.end = i, this.children = a, this.positions = o, this.blankFirstLine = !1, this.hashProp = [[A.contextHash, r]];
+		this.type = e, this.value = t, this.from = n, this.hash = r, this.end = i, this.children = a, this.positions = o, this.blank = !1, this.hashProp = [[A.contextHash, r]];
 	}
 	addChild(e, t) {
 		e.prop(A.contextHash) != this.hash && (e = new _(e.type, e.children, e.positions, e.length, this.hashProp)), this.children.push(e), this.positions.push(t);
@@ -7401,7 +7399,13 @@ var ba = {
 		return n.next == 62 && (n.markers.push(Y(J.QuoteMark, t.lineStart + n.pos, t.lineStart + n.pos + 1)), n.moveBase(n.pos + (xa(n.text.charCodeAt(n.pos + 1)) ? 2 : 1)), e.end = t.lineStart + n.text.length, !0);
 	},
 	[J.ListItem](e, t, n) {
-		return !(n.next < 0 ? e.blankFirstLine && e.children.length == 1 : n.indent < n.baseIndent + e.value) && (n.moveBaseColumn(n.baseIndent + e.value), !0);
+		if (n.next < 0) {
+			if (e.blank) return !1;
+		} else {
+			if (n.indent < n.baseIndent + e.value) return !1;
+			e.blank = !1;
+		}
+		return n.moveBaseColumn(n.baseIndent + e.value), !0;
 	},
 	[J.OrderedList]: ya,
 	[J.BulletList]: ya,
@@ -7556,14 +7560,14 @@ var za = {
 		if (n < 0) return !1;
 		e.block.type != J.BulletList && e.startContext(J.BulletList, t.basePos, t.next);
 		let r = La(t, t.pos + 1);
-		return e.startContext(J.ListItem, t.basePos, r - t.baseIndent), e.addNode(J.ListMark, e.lineStart + t.pos, e.lineStart + t.pos + n), t.moveBaseColumn(r), e.block.blankFirstLine = r >= t.text.length, null;
+		return e.startContext(J.ListItem, t.basePos, r - t.baseIndent), e.addNode(J.ListMark, e.lineStart + t.pos, e.lineStart + t.pos + n), t.moveBaseColumn(r), e.block.blank = t.basePos == t.text.length, null;
 	},
 	OrderedList(e, t) {
 		let n = ka(t, e, !1);
 		if (n < 0) return !1;
 		e.block.type != J.OrderedList && e.startContext(J.OrderedList, t.basePos, t.text.charCodeAt(t.pos + n - 1));
 		let r = La(t, t.pos + n);
-		return e.startContext(J.ListItem, t.basePos, r - t.baseIndent), e.addNode(J.ListMark, e.lineStart + t.pos, e.lineStart + t.pos + n), t.moveBaseColumn(r), e.block.blankFirstLine = r == t.text.length, null;
+		return e.startContext(J.ListItem, t.basePos, r - t.baseIndent), e.addNode(J.ListMark, e.lineStart + t.pos, e.lineStart + t.pos + n), t.moveBaseColumn(r), e.block.blank = t.basePos == t.text.length, null;
 	},
 	ATXHeading(e, t) {
 		let n = Aa(t);
@@ -7644,6 +7648,7 @@ var Ha = class {
 		let r = t.depth < e.stack.length ? -1 : ja(t), i = t.next;
 		if (r < 0) return !1;
 		let a = Y(J.HeaderMark, e.lineStart + t.pos, e.lineStart + r);
+		for (let e of t.markers) n.marks.push(e);
 		return e.nextLine(), e.addLeafElement(n, Y(i == 61 ? J.SetextHeading1 : J.SetextHeading2, n.start, e.prevLineEnd(), [...e.parser.parseInline(n.content, n.start), a])), !0;
 	}
 	finish() {
@@ -7669,7 +7674,7 @@ var Ha = class {
 	end: 0
 }, Ka = class {
 	constructor(e, t, n, r) {
-		this.parser = e, this.input = t, this.ranges = r, this.line = new va(), this.atEnd = !1, this.reusePlaceholders = /* @__PURE__ */ new Map(), this.stoppedAt = null, this.rangeI = 0, this.to = r[r.length - 1].to, this.lineStart = this.absoluteLineStart = this.absoluteLineEnd = r[0].from, this.block = ga.create(J.Document, 0, this.lineStart, 0, 0), this.stack = [this.block], this.fragments = n.length ? new yo(n, t) : null, this.readLine();
+		this.parser = e, this.input = t, this.ranges = r, this.line = new va(), this.atEnd = !1, this.reusePlaceholders = /* @__PURE__ */ new Map(), this.stoppedAt = null, this.rangeI = 0, this.to = r[r.length - 1].to, this.lineStart = this.absoluteLineStart = this.absoluteLineEnd = r[0].from, this.block = ga.create(J.Document, 0, this.lineStart, 0, 0), this.stack = [this.block], this.fragments = n.length ? new bo(n, t) : null, this.readLine();
 	}
 	get parsedPos() {
 		return this.absoluteLineStart;
@@ -7691,13 +7696,13 @@ var Ha = class {
 			if (!this.nextLine()) return this.finish();
 		}
 		if (this.fragments && this.reuseFragment(e.basePos)) return null;
-		start: for (;;) {
+		e: for (;;) {
 			for (let t of this.parser.blockParsers) if (t) {
 				let n = t(this, e);
 				if (n != 0) {
 					if (n == 1) return null;
 					e.forward();
-					continue start;
+					continue e;
 				}
 			}
 			break;
@@ -7708,9 +7713,9 @@ var Ha = class {
 			let n = e(this, t);
 			n && t.parsers.push(n);
 		}
-		lines: for (; this.nextLine() && e.pos != e.text.length;) {
+		e: for (; this.nextLine() && e.pos != e.text.length;) {
 			if (e.indent < e.baseIndent + 4) {
-				for (let n of this.parser.endLeafBlock) if (n(this, e, t)) break lines;
+				for (let n of this.parser.endLeafBlock) if (n(this, e, t)) break e;
 			}
 			for (let n of t.parsers) if (n.nextLine(this, e, t)) return null;
 			t.content += "\n" + e.scrub();
@@ -7725,7 +7730,7 @@ var Ha = class {
 	reuseFragment(e) {
 		if (!this.fragments.moveTo(this.absoluteLineStart + e, this.absoluteLineStart) || !this.fragments.matches(this.block.hash)) return !1;
 		let t = this.fragments.takeNodes(this);
-		return t ? (this.absoluteLineStart += t, this.lineStart = xo(this.absoluteLineStart, this.ranges), this.moveRangeI(), this.absoluteLineStart < this.to ? (this.lineStart++, this.absoluteLineStart++, this.readLine()) : (this.atEnd = !0, this.readLine()), !0) : !1;
+		return t ? (this.absoluteLineStart += t, this.lineStart = So(this.absoluteLineStart, this.ranges), this.moveRangeI(), this.absoluteLineStart < this.to ? (this.lineStart++, this.absoluteLineStart++, this.readLine()) : (this.atEnd = !0, this.readLine()), !0) : !1;
 	}
 	get depth() {
 		return this.stack.length;
@@ -7897,13 +7902,13 @@ var Ja = class e extends Ae {
 	}
 	parseInline(e, t) {
 		let n = new go(this, e, t);
-		outer: for (let e = t; e < n.end;) {
+		e: for (let e = t; e < n.end;) {
 			let t = n.char(e);
 			for (let r of this.inlineParsers) if (r) {
 				let i = r(n, t, e);
 				if (i >= 0) {
 					e = i;
-					continue outer;
+					continue e;
 				}
 			}
 			e++;
@@ -8104,7 +8109,7 @@ function po(e, t, n) {
 			let a = e.charCodeAt(r);
 			if (a == 62 && !i) return Y(J.URL, t + n, r + 1 + n);
 			if (a == 60 && !i || a == 10) return !1;
-			i = a == 92;
+			i = !i && a == 92;
 		}
 		return null;
 	}
@@ -8136,7 +8141,7 @@ function mo(e, t, n) {
 	return null;
 }
 function ho(e, t, n, r) {
-	for (let i = !1, a = t + 1, o = Math.min(e.length, a + 999); a < o; a++) {
+	for (let i = !1, a = t + 1, o = Math.min(e.length, a + 1e3); a < o; a++) {
 		let o = e.charCodeAt(a);
 		if (i) i = !1;
 		else if (o == 93) return !r && Y(J.LinkLabel, t + n, a + 1 + n);
@@ -8243,12 +8248,26 @@ function _o(e, t) {
 	}
 	return n;
 }
-var vo = [
+function vo(e, t, n) {
+	for (let r = t, i = !1; r > e;) {
+		let t = Math.max(e, r - 256), a = n.read(t, r);
+		for (let e = a.length - 1; e >= 0; e--) {
+			let n = a.charCodeAt(e);
+			if (n == 10) {
+				if (i) return t + e;
+				i = !0;
+			} else !xa(n) && n != 62 && (i = !1);
+		}
+		r = t;
+	}
+	return e;
+}
+var yo = [
 	J.CodeBlock,
 	J.ListItem,
 	J.OrderedList,
 	J.BulletList
-], yo = class {
+], bo = class {
 	constructor(e, t) {
 		this.fragments = e, this.input = t, this.i = 0, this.fragment = null, this.fragmentEnd = -1, this.cursor = null, e.length && (this.fragment = e[this.i++]);
 	}
@@ -8258,11 +8277,7 @@ var vo = [
 	moveTo(e, t) {
 		for (; this.fragment && this.fragment.to <= e;) this.nextFragment();
 		if (!this.fragment || this.fragment.from > (e ? e - 1 : 0)) return !1;
-		if (this.fragmentEnd < 0) {
-			let e = this.fragment.to;
-			for (; e > 0 && this.input.read(e - 1, e) != "\n";) e--;
-			this.fragmentEnd = e ? e - 1 : 0;
-		}
+		this.fragmentEnd < 0 && (this.fragmentEnd = this.fragment.openEnd ? vo(this.fragment.from, this.fragment.to, this.input) : this.fragment.to);
 		let n = this.cursor;
 		n || (n = this.cursor = this.fragment.tree.cursor(p.IncludeAnonymous | p.IgnoreMounts), n.firstChild());
 		let r = e + this.fragment.offset;
@@ -8279,35 +8294,35 @@ var vo = [
 	}
 	takeNodes(e) {
 		let t = this.cursor, n = this.fragment.offset, r = this.fragmentEnd - +!!this.fragment.openEnd, i = e.absoluteLineStart, a = i, o = e.block.children.length, s = e.lineStart - e.block.from >> 2, c = a, l = o;
-		scan: for (;;) {
-			if (t.to - n > Math.min(r, e.to) || t.type.isAnonymous && t.tree && (t.to - t.from > s || !bo(t.tree))) {
+		e: for (;;) {
+			if (t.to - n > Math.min(r, e.to) || t.type.isAnonymous && t.tree && (t.to - t.from > s || !xo(t.tree))) {
 				if (t.type.isAnonymous && t.firstChild()) continue;
 				break;
 			}
-			let i = xo(t.from - n, e.ranges);
+			let i = So(t.from - n, e.ranges);
 			if (t.to - n <= e.ranges[e.rangeI].to) e.addNode(t.tree, i);
 			else {
 				let n = new _(e.parser.nodeSet.types[J.Paragraph], [], [], 0, e.block.hashProp);
 				e.reusePlaceholders.set(n, t.tree), e.addNode(n, i);
 			}
-			for ((t.type.isAnonymous || t.type.is("Block")) && (t.type.isAnonymous || vo.indexOf(t.type.id) < 0 ? (a = t.to - n, o = e.block.children.length) : (a = c, o = l), c = t.to - n, l = e.block.children.length);;) {
-				if (t.nextSibling()) continue scan;
-				if (!t.parent() || !t.type.isAnonymous) break scan;
+			for ((t.type.isAnonymous || t.type.is("Block")) && (t.type.isAnonymous || yo.indexOf(t.type.id) < 0 ? (a = c = t.to - n, o = l = e.block.children.length) : (a = c, o = l, t.type.id == J.ListItem && (c = t.to - n, l = e.block.children.length)));;) {
+				if (t.nextSibling()) continue e;
+				if (!t.parent() || !t.type.isAnonymous) break e;
 			}
 		}
 		for (; e.block.children.length > o;) e.block.children.pop(), e.block.positions.pop();
 		return a - i;
 	}
 };
-function bo(e) {
+function xo(e) {
 	for (; e.type.isAnonymous;) {
 		let t = e.children[e.children.length - 1];
 		if (t instanceof _) e = t;
 		else return !1;
 	}
-	return e.type.is("Block") && vo.indexOf(e.type.id) < 0;
+	return e.type.is("Block") && yo.indexOf(e.type.id) < 0;
 }
-function xo(e, t) {
+function So(e, t) {
 	let n = e;
 	for (let r = 1; r < t.length; r++) {
 		let i = t[r - 1].to, a = t[r].from;
@@ -8315,7 +8330,7 @@ function xo(e, t) {
 	}
 	return n;
 }
-var So = i({
+var Co = i({
 	"Blockquote/...": j.quote,
 	HorizontalRule: j.contentSeparator,
 	"ATXHeading1/... SetextHeading1/...": j.heading1,
@@ -8338,8 +8353,8 @@ var So = i({
 	"CodeInfo LinkLabel": j.labelName,
 	LinkTitle: j.string,
 	Paragraph: j.content
-}), Co = new Ja(new M(Qa).extend(So), Object.keys(za).map((e) => za[e]), Object.keys(za).map((e) => Ua[e]), Object.keys(za), Wa, ba, Object.keys(uo).map((e) => uo[e]), Object.keys(uo), []);
-function wo(e, t, n) {
+}), wo = new Ja(new M(Qa).extend(Co), Object.keys(za).map((e) => za[e]), Object.keys(za).map((e) => Ua[e]), Object.keys(za), Wa, ba, Object.keys(uo).map((e) => uo[e]), Object.keys(uo), []);
+function To(e, t, n) {
 	let r = [];
 	for (let i = e.firstChild, a = t;; i = i.nextSibling) {
 		let e = i ? i.from : n;
@@ -8351,7 +8366,7 @@ function wo(e, t, n) {
 	}
 	return r;
 }
-function To(e) {
+function Eo(e) {
 	let { codeParser: t, htmlParser: n } = e;
 	return { wrap: P((e, r) => {
 		let i = e.type.id;
@@ -8369,15 +8384,15 @@ function To(e) {
 			};
 		} else if (n && (i == J.HTMLBlock || i == J.HTMLTag || i == J.CommentBlock)) return {
 			parser: n,
-			overlay: wo(e.node, e.from, e.to)
+			overlay: To(e.node, e.from, e.to)
 		};
 		return null;
 	}) };
 }
-var Eo = {
+var Do = {
 	resolve: "Strikethrough",
 	mark: "StrikethroughMark"
-}, Do = {
+}, Oo = {
 	defineNodes: [{
 		name: "Strikethrough",
 		style: { "Strikethrough/...": j.strikethrough }
@@ -8390,12 +8405,12 @@ var Eo = {
 		parse(e, t, n) {
 			if (t != 126 || e.char(n + 1) != 126 || e.char(n + 2) == 126) return -1;
 			let r = e.slice(n - 1, n), i = e.slice(n + 2, n + 3), a = /\s|^$/.test(r), o = /\s|^$/.test(i), s = lo.test(r), c = lo.test(i);
-			return e.addDelimiter(Eo, n, n + 2, !o && (!c || a || s), !a && (!s || o || c));
+			return e.addDelimiter(Do, n, n + 2, !o && (!c || a || s), !a && (!s || o || c));
 		},
 		after: "Emphasis"
 	}]
 };
-function Oo(e, t, n = 0, r, i = 0) {
+function ko(e, t, n = 0, r, i = 0) {
 	let a = 0, o = !0, s = -1, c = -1, l = !1, u = () => {
 		r.push(e.elt("TableCell", i + s, i + c, e.parser.parseInline(t.slice(s, c), i + s)));
 	};
@@ -8405,7 +8420,7 @@ function Oo(e, t, n = 0, r, i = 0) {
 	}
 	return s > -1 && (a++, r && u()), a;
 }
-function ko(e, t) {
+function Ao(e, t) {
 	for (let n = t; n < e.length; n++) {
 		let t = e.charCodeAt(n);
 		if (t == 124) return !0;
@@ -8413,7 +8428,7 @@ function ko(e, t) {
 	}
 	return !1;
 }
-var Ao = /^[>\s]*\|?(\s*:?-+:?\s*\|)+(\s*:?-+:?\s*)?$/, jo = class {
+var jo = /^(?:\s*>)*(?:\s*\|)?(\s*:?-+:?\s*\|)+(\s*:?-+:?\s*)?$/, Mo = class {
 	constructor() {
 		this.rows = null;
 	}
@@ -8421,20 +8436,20 @@ var Ao = /^[>\s]*\|?(\s*:?-+:?\s*\|)+(\s*:?-+:?\s*)?$/, jo = class {
 		if (this.rows == null) {
 			this.rows = !1;
 			let r;
-			if ((t.next == 45 || t.next == 58 || t.next == 124) && Ao.test(r = t.text.slice(t.pos))) {
+			if ((t.next == 45 || t.next == 58 || t.next == 124) && jo.test(r = t.text.slice(t.pos))) {
 				let i = [];
-				Oo(e, n.content, 0, i, n.start) == Oo(e, r, 0) && (this.rows = [e.elt("TableHeader", n.start, n.start + n.content.length, i), e.elt("TableDelimiter", e.lineStart + t.pos, e.lineStart + t.text.length)]);
+				ko(e, n.content, 0, i, n.start) == ko(e, r, 0) && (this.rows = [e.elt("TableHeader", n.start, n.start + n.content.length, i), e.elt("TableDelimiter", e.lineStart + t.pos, e.lineStart + t.text.length)]);
 			}
 		} else if (this.rows) {
 			let n = [];
-			Oo(e, t.text, t.pos, n, e.lineStart), this.rows.push(e.elt("TableRow", e.lineStart + t.pos, e.lineStart + t.text.length, n));
+			ko(e, t.text, t.pos, n, e.lineStart), this.rows.push(e.elt("TableRow", e.lineStart + t.pos, e.lineStart + t.text.length, n));
 		}
 		return !1;
 	}
 	finish(e, t) {
 		return this.rows ? (e.addLeafElement(t, e.elt("Table", t.start, t.start + t.content.length, this.rows)), !0) : !1;
 	}
-}, Mo = {
+}, No = {
 	defineNodes: [
 		{
 			name: "Table",
@@ -8457,23 +8472,23 @@ var Ao = /^[>\s]*\|?(\s*:?-+:?\s*\|)+(\s*:?-+:?\s*)?$/, jo = class {
 	parseBlock: [{
 		name: "Table",
 		leaf(e, t) {
-			return ko(t.content, 0) ? new jo() : null;
+			return Ao(t.content, 0) ? new Mo() : null;
 		},
 		endLeaf(e, t, n) {
-			if (n.parsers.some((e) => e instanceof jo) || !ko(t.text, t.basePos)) return !1;
+			if (n.parsers.some((e) => e instanceof Mo) || !Ao(t.text, t.basePos)) return !1;
 			let r = e.peekLine();
-			return Ao.test(r) && Oo(e, t.text, t.basePos) == Oo(e, r, t.basePos);
+			return jo.test(r) && ko(e, t.text, t.basePos) == ko(e, r, t.basePos);
 		},
 		before: "SetextHeading"
 	}]
-}, No = class {
+}, Po = class {
 	nextLine() {
 		return !1;
 	}
 	finish(e, t) {
 		return e.addLeafElement(t, e.elt("Task", t.start, t.start + t.content.length, [e.elt("TaskMarker", t.start, t.start + 3), ...e.parser.parseInline(t.content.slice(3), t.start + 3)])), !0;
 	}
-}, Po = {
+}, Fo = {
 	defineNodes: [{
 		name: "Task",
 		block: !0,
@@ -8485,52 +8500,52 @@ var Ao = /^[>\s]*\|?(\s*:?-+:?\s*\|)+(\s*:?-+:?\s*)?$/, jo = class {
 	parseBlock: [{
 		name: "TaskList",
 		leaf(e, t) {
-			return /^\[[ xX]\][ \t]/.test(t.content) && e.parentType().name == "ListItem" ? new No() : null;
+			return /^\[[ xX]\][ \t]/.test(t.content) && e.parentType().name == "ListItem" ? new Po() : null;
 		},
 		after: "SetextHeading"
 	}]
-}, Fo = /(www\.)|(https?:\/\/)|([\w.+-]{1,100}@)|(mailto:|xmpp:)/gy, Io = /[\w-]+(\.[\w-]+)+(:\d+)?(\/[^\s<]*)?/gy, Lo = /[\w-]+\.[\w-]+($|[/:])/, Ro = /[\w.+-]+@[\w-]+(\.[\w.-]+)+/gy, zo = /\/[a-zA-Z\d@.]+/gy;
-function Bo(e, t, n, r) {
+}, Io = /(www\.)|(https?:\/\/)|([\w.+-]{1,100}@)|(mailto:|xmpp:)/gy, Lo = /[\w-]+(\.[\w-]+)+(:\d+)?(\/[^\s<]*)?/gy, Ro = /[\w-]+\.[\w-]+($|[/:])/, zo = /[\w.+-]+@[\w-]+(\.[\w.-]+)+/gy, Bo = /\/[a-zA-Z\d@.]+/gy;
+function Vo(e, t, n, r) {
 	let i = 0;
 	for (let a = t; a < n; a++) e[a] == r && i++;
 	return i;
 }
-function Vo(e, t) {
-	Io.lastIndex = t;
-	let n = Io.exec(e);
-	if (!n || Lo.exec(n[0])[0].indexOf("_") > -1) return -1;
+function Ho(e, t) {
+	Lo.lastIndex = t;
+	let n = Lo.exec(e);
+	if (!n || Ro.exec(n[0])[0].indexOf("_") > -1) return -1;
 	let r = t + n[0].length;
 	for (;;) {
 		let n = e[r - 1], i;
-		if (/[?!.,:*_~]/.test(n) || n == ")" && Bo(e, t, r, ")") > Bo(e, t, r, "(")) r--;
+		if (/[?!.,:*_~]/.test(n) || n == ")" && Vo(e, t, r, ")") > Vo(e, t, r, "(")) r--;
 		else if (n == ";" && (i = /&(?:#\d+|#x[a-f\d]+|\w+);$/.exec(e.slice(t, r)))) r = t + i.index;
 		else break;
 	}
 	return r;
 }
-function Ho(e, t) {
-	Ro.lastIndex = t;
-	let n = Ro.exec(e);
+function Uo(e, t) {
+	zo.lastIndex = t;
+	let n = zo.exec(e);
 	if (!n) return -1;
 	let r = n[0][n[0].length - 1];
 	return r == "_" || r == "-" ? -1 : t + n[0].length - +(r == ".");
 }
-var Uo = [
-	Mo,
-	Po,
-	Do,
+var Wo = [
+	No,
+	Fo,
+	Oo,
 	{ parseInline: [{
 		name: "Autolink",
 		parse(e, t, n) {
 			let r = n - e.offset;
 			if (r && /\w/.test(e.text[r - 1])) return -1;
-			Fo.lastIndex = r;
-			let i = Fo.exec(e.text), a = -1;
-			return !i || (i[1] || i[2] ? (a = Vo(e.text, r + i[0].length), a > -1 && e.hasOpenLink && (a = r + /([^\[\]]|\[[^\]]*\])*/.exec(e.text.slice(r, a))[0].length)) : i[3] ? a = Ho(e.text, r) : (a = Ho(e.text, r + i[0].length), a > -1 && i[0] == "xmpp:" && (zo.lastIndex = a, i = zo.exec(e.text), i && (a = i.index + i[0].length))), a < 0) ? -1 : (e.addElement(e.elt("URL", n, a + e.offset)), a + e.offset);
+			Io.lastIndex = r;
+			let i = Io.exec(e.text), a = -1;
+			return !i || (i[1] || i[2] ? (a = Ho(e.text, r + i[0].length), a > -1 && e.hasOpenLink && (a = r + /([^\[\]]|\[[^\]]*\])*/.exec(e.text.slice(r, a))[0].length)) : i[3] ? a = Uo(e.text, r) : (a = Uo(e.text, r + i[0].length), a > -1 && i[0] == "xmpp:" && (Bo.lastIndex = a, i = Bo.exec(e.text), i && (a = i.index + i[0].length))), a < 0) ? -1 : (e.addElement(e.elt("URL", n, a + e.offset)), a + e.offset);
 		}
 	}] }
 ];
-function Wo(e, t, n) {
+function Go(e, t, n) {
 	return (r, i, a) => {
 		if (i != e || r.char(a + 1) == e) return -1;
 		let o = [r.elt(n, a, a + 1)];
@@ -8542,7 +8557,7 @@ function Wo(e, t, n) {
 		return -1;
 	};
 }
-var Go = {
+var Ko = {
 	defineNodes: [{
 		name: "Superscript",
 		style: j.special(j.content)
@@ -8552,9 +8567,9 @@ var Go = {
 	}],
 	parseInline: [{
 		name: "Superscript",
-		parse: Wo(94, "Superscript", "SuperscriptMark")
+		parse: Go(94, "Superscript", "SuperscriptMark")
 	}]
-}, Ko = {
+}, qo = {
 	defineNodes: [{
 		name: "Subscript",
 		style: j.special(j.content)
@@ -8564,9 +8579,9 @@ var Go = {
 	}],
 	parseInline: [{
 		name: "Subscript",
-		parse: Wo(126, "Subscript", "SubscriptMark")
+		parse: Go(126, "Subscript", "SubscriptMark")
 	}]
-}, qo = {
+}, Jo = {
 	defineNodes: [{
 		name: "Emoji",
 		style: j.character
@@ -8578,39 +8593,39 @@ var Go = {
 			return t != 58 || !(r = /^[a-zA-Z_0-9]+:/.exec(e.slice(n + 1, e.end))) ? -1 : e.addElement(e.elt("Emoji", n, n + 1 + r[0].length));
 		}
 	}]
-}, Jo = /* @__PURE__ */ e({ markdown: () => vs }), Yo = /*@__PURE__*/ ce({ commentTokens: { block: {
+}, Yo = /* @__PURE__ */ e({ markdown: () => vs }), Xo = /*@__PURE__*/ ce({ commentTokens: { block: {
 	open: "<!--",
 	close: "-->"
-} } }), Xo = /*@__PURE__*/ new A(), Zo = /*@__PURE__*/ Co.configure({ props: [
-	/*@__PURE__*/ ne.add((e) => !e.is("Block") || e.is("Document") || Qo(e) != null || $o(e) ? void 0 : (e, t) => ({
+} } }), Zo = /*@__PURE__*/ new A(), Qo = /*@__PURE__*/ wo.configure({ props: [
+	/*@__PURE__*/ ne.add((e) => !e.is("Block") || e.is("Document") || $o(e) != null || es(e) ? void 0 : (e, t) => ({
 		from: t.doc.lineAt(e.from).to,
 		to: e.to
 	})),
-	/*@__PURE__*/ Xo.add(Qo),
+	/*@__PURE__*/ Zo.add($o),
 	/*@__PURE__*/ Ce.add({ Document: () => null }),
-	/*@__PURE__*/ S.add({ Document: Yo })
+	/*@__PURE__*/ S.add({ Document: Xo })
 ] });
-function Qo(e) {
+function $o(e) {
 	let t = /^(?:ATX|Setext)Heading(\d)$/.exec(e.name);
 	return t ? +t[1] : void 0;
 }
-function $o(e) {
+function es(e) {
 	return e.name == "OrderedList" || e.name == "BulletList";
 }
-function es(e, t) {
+function ts(e, t) {
 	let n = e;
 	for (;;) {
 		let e = n.nextSibling, r;
-		if (!e || (r = Qo(e.type)) != null && r <= t) break;
+		if (!e || (r = $o(e.type)) != null && r <= t) break;
 		n = e;
 	}
 	return n.to;
 }
-var ts = /*@__PURE__*/ l.of((e, t, n) => {
+var ns = /*@__PURE__*/ l.of((e, t, n) => {
 	for (let r = v(e).resolveInner(n, -1); r && !(r.from < t); r = r.parent) {
-		let e = r.type.prop(Xo);
+		let e = r.type.prop(Zo);
 		if (e == null) continue;
-		let t = es(r, e);
+		let t = ts(r, e);
 		if (t > n) return {
 			from: n,
 			to: t
@@ -8618,20 +8633,20 @@ var ts = /*@__PURE__*/ l.of((e, t, n) => {
 	}
 	return null;
 });
-function ns(e) {
-	return new pe(Yo, e, [], "markdown");
+function rs(e) {
+	return new pe(Xo, e, [], "markdown");
 }
-var rs = /*@__PURE__*/ ns(Zo), is = /*@__PURE__*/ ns(/* @__PURE__ */ Zo.configure([
-	Uo,
-	Ko,
-	Go,
+var is = /*@__PURE__*/ rs(Qo), as = /*@__PURE__*/ rs(/* @__PURE__ */ Qo.configure([
+	Wo,
 	qo,
+	Ko,
+	Jo,
 	{ props: [/*@__PURE__*/ ne.add({ Table: (e, t) => ({
 		from: t.doc.lineAt(e.from).to,
 		to: e.to
 	}) })] }
 ]));
-function as(e, t) {
+function os(e, t) {
 	return (n) => {
 		if (n && e) {
 			let t = null;
@@ -8641,7 +8656,7 @@ function as(e, t) {
 		return t ? t.parser : null;
 	};
 }
-var os = class {
+var ss = class {
 	constructor(e, t, n, r, i, a, o) {
 		this.node = e, this.from = t, this.to = n, this.spaceBefore = r, this.spaceAfter = i, this.type = a, this.item = o;
 	}
@@ -8655,11 +8670,11 @@ var os = class {
 		return n + (t ? this.spaceAfter : "");
 	}
 	marker(e, t) {
-		let n = this.node.name == "OrderedList" ? String(+cs(this.item, e)[2] + t) : "";
+		let n = this.node.name == "OrderedList" ? String(+ls(this.item, e)[2] + t) : "";
 		return this.spaceBefore + n + this.type + this.spaceAfter;
 	}
 };
-function ss(e, t) {
+function cs(e, t) {
 	let n = [], r = [];
 	for (let t = e; t; t = t.parent) {
 		if (t.name == "FencedCode") return r;
@@ -8667,26 +8682,26 @@ function ss(e, t) {
 	}
 	for (let e = n.length - 1; e >= 0; e--) {
 		let i = n[e], a, o = t.lineAt(i.from), s = i.from - o.from;
-		if (i.name == "Blockquote" && (a = /^ *>( ?)/.exec(o.text.slice(s)))) r.push(new os(i, s, s + a[0].length, "", a[1], ">", null));
+		if (i.name == "Blockquote" && (a = /^ *>( ?)/.exec(o.text.slice(s)))) r.push(new ss(i, s, s + a[0].length, "", a[1], ">", null));
 		else if (i.name == "ListItem" && i.parent.name == "OrderedList" && (a = /^( *)\d+([.)])( *)/.exec(o.text.slice(s)))) {
 			let e = a[3], t = a[0].length;
-			e.length >= 4 && (e = e.slice(0, e.length - 4), t -= 4), r.push(new os(i.parent, s, s + t, a[1], e, a[2], i));
+			e.length >= 4 && (e = e.slice(0, e.length - 4), t -= 4), r.push(new ss(i.parent, s, s + t, a[1], e, a[2], i));
 		} else if (i.name == "ListItem" && i.parent.name == "BulletList" && (a = /^( *)([-+*])( {1,4}\[[ xX]\])?( +)/.exec(o.text.slice(s)))) {
 			let e = a[4], t = a[0].length;
 			e.length > 4 && (e = e.slice(0, e.length - 4), t -= 4);
 			let n = a[2];
-			a[3] && (n += a[3].replace(/[xX]/, " ")), r.push(new os(i.parent, s, s + t, a[1], e, n, i));
+			a[3] && (n += a[3].replace(/[xX]/, " ")), r.push(new ss(i.parent, s, s + t, a[1], e, n, i));
 		}
 	}
 	return r;
 }
-function cs(e, t) {
+function ls(e, t) {
 	return /^(\s*)(\d+)(?=[.)])/.exec(t.sliceString(e.from, e.from + 10));
 }
-function ls(e, t, n, r = 0) {
+function us(e, t, n, r = 0) {
 	for (let i = -1, a = e;;) {
 		if (a.name == "ListItem") {
-			let e = cs(a, t), o = +e[2];
+			let e = ls(a, t), o = +e[2];
 			if (i >= 0) {
 				if (o != i + 1) return;
 				n.push({
@@ -8702,85 +8717,13 @@ function ls(e, t, n, r = 0) {
 		a = e;
 	}
 }
-function us(e, t) {
+function ds(e, t) {
 	let n = /^[ \t]*/.exec(e)[0].length;
 	if (!n || t.facet(b) != "	") return e;
 	let r = ie(e, 4, n), i = "";
 	for (let e = r; e > 0;) e >= 4 ? (i += "	", e -= 4) : (i += " ", e--);
 	return i + e.slice(n);
 }
-var ds = /*@__PURE__*/ ((e = {}) => ({ state: t, dispatch: n }) => {
-	let r = v(t), { doc: i } = t, a = null, o = t.changeByRange((n) => {
-		if (!n.empty || !is.isActiveAt(t, n.from, -1) && !is.isActiveAt(t, n.from, 1)) return a = { range: n };
-		let o = n.from, s = i.lineAt(o), c = ss(r.resolveInner(o, -1), i);
-		for (; c.length && c[c.length - 1].from > o - s.from;) c.pop();
-		if (!c.length) return a = { range: n };
-		let l = c[c.length - 1];
-		if (l.to - l.spaceAfter.length > o - s.from) return a = { range: n };
-		let u = o >= l.to - l.spaceAfter.length && !/\S/.test(s.text.slice(l.to));
-		if (l.item && u) {
-			if (l.item.from < s.from && !/^[\s>]*$/.test(s.text.slice(0, l.to))) return a = { range: n };
-			let r = l.node.firstChild, u = l.node.getChild("ListItem", "ListItem");
-			if (r.to >= o || u && u.to < o || s.from > 0 && !/[^\s>]/.test(i.lineAt(s.from - 1).text) || e.nonTightLists === !1) {
-				let e = c.length > 1 ? c[c.length - 2] : null, t, n = "";
-				e && e.item ? (t = s.from + e.from, n = e.marker(i, 1)) : t = s.from + (e ? e.to : 0);
-				let r = [{
-					from: t,
-					to: o,
-					insert: n
-				}];
-				return l.node.name == "OrderedList" && ls(l.item, i, r, -2), e && e.node.name == "OrderedList" && ls(e.item, i, r), {
-					range: w.cursor(t + n.length),
-					changes: r
-				};
-			}
-			{
-				let e = ms(c, t, s);
-				return {
-					range: w.cursor(o + e.length + 1),
-					changes: {
-						from: s.from,
-						insert: e + t.lineBreak
-					}
-				};
-			}
-		}
-		if (l.node.name == "Blockquote" && u && s.from) {
-			let e = i.lineAt(s.from - 1), r = />\s*$/.exec(e.text);
-			if (r && r.index == l.from) {
-				let i = t.changes([{
-					from: e.from + r.index,
-					to: e.to
-				}, {
-					from: s.from + l.from,
-					to: s.to
-				}]);
-				return {
-					range: n.map(i),
-					changes: i
-				};
-			}
-		}
-		let d = [];
-		l.node.name == "OrderedList" && ls(l.item, i, d);
-		let f = l.item && l.item.from < s.from, p = "";
-		if (!f || /^[\s\d.)\-+*>]*/.exec(s.text)[0].length >= l.to) for (let e = 0, t = c.length - 1; e <= t; e++) p += e == t && !f ? c[e].marker(i, 1) : c[e].blank(e < t ? ie(s.text, 4, c[e + 1].from) - p.length : null);
-		let m = o;
-		for (; m > s.from && /\s/.test(s.text.charAt(m - s.from - 1));) m--;
-		return p = us(p, t), ps(l.node, t.doc) && (p = ms(c, t, s) + t.lineBreak + p), d.push({
-			from: m,
-			to: o,
-			insert: t.lineBreak + p
-		}), {
-			range: w.cursor(m + p.length + 1),
-			changes: d
-		};
-	});
-	return !a && (n(t.update(o, {
-		scrollIntoView: !0,
-		userEvent: "input"
-	})), !0);
-})();
 function fs(e) {
 	return e.name == "QuoteMark" || e.name == "ListMark";
 }
@@ -8794,7 +8737,7 @@ function ps(e, t) {
 function ms(e, t, n) {
 	let r = "";
 	for (let t = 0, i = e.length - 2; t <= i; t++) r += e[t].blank(t < i ? ie(n.text, 4, e[t + 1].from) - r.length : null, t < i);
-	return us(r, t);
+	return ds(r, t);
 }
 function hs(e, t) {
 	let n = e.resolveInner(t, -1), r = t;
@@ -8806,14 +8749,85 @@ function hs(e, t) {
 }
 var gs = [{
 	key: "Enter",
-	run: ds
+	run: /* @__PURE__ */ ((e = {}) => ({ state: t, dispatch: n }) => {
+		let r = v(t), { doc: i } = t, a = null, o = t.changeByRange((n) => {
+			if (!n.empty || !as.isActiveAt(t, n.from, -1) && !as.isActiveAt(t, n.from, 1)) return a = { range: n };
+			let o = n.from, s = i.lineAt(o), c = cs(r.resolveInner(o, -1), i);
+			for (; c.length && c[c.length - 1].from > o - s.from;) c.pop();
+			if (!c.length) return a = { range: n };
+			let l = c[c.length - 1];
+			if (l.to - l.spaceAfter.length > o - s.from) return a = { range: n };
+			let u = o >= l.to - l.spaceAfter.length && !/\S/.test(s.text.slice(l.to));
+			if (l.item && u) {
+				if (l.item.from < s.from && !/^[\s>]*$/.test(s.text.slice(0, l.to))) return a = { range: n };
+				let r = l.node.firstChild, u = l.node.getChild("ListItem", "ListItem");
+				if (r.to >= o || u && u.to < o || s.from > 0 && !/[^\s>]/.test(i.lineAt(s.from - 1).text) || e.nonTightLists === !1) {
+					let e = c.length > 1 ? c[c.length - 2] : null, t, n = "";
+					e && e.item ? (t = s.from + e.from, n = e.marker(i, 1)) : t = s.from + (e ? e.to : 0);
+					let r = [{
+						from: t,
+						to: o,
+						insert: n
+					}];
+					return l.node.name == "OrderedList" && us(l.item, i, r, -2), e && e.node.name == "OrderedList" && us(e.item, i, r), {
+						range: w.cursor(t + n.length),
+						changes: r
+					};
+				}
+				{
+					let e = ms(c, t, s);
+					return {
+						range: w.cursor(o + e.length + 1),
+						changes: {
+							from: s.from,
+							insert: e + t.lineBreak
+						}
+					};
+				}
+			}
+			if (l.node.name == "Blockquote" && u && s.from) {
+				let e = i.lineAt(s.from - 1), r = />\s*$/.exec(e.text);
+				if (r && r.index == l.from) {
+					let i = t.changes([{
+						from: e.from + r.index,
+						to: e.to
+					}, {
+						from: s.from + l.from,
+						to: s.to
+					}]);
+					return {
+						range: n.map(i),
+						changes: i
+					};
+				}
+			}
+			let d = [];
+			l.node.name == "OrderedList" && us(l.item, i, d);
+			let f = l.item && l.item.from < s.from, p = "";
+			if (!f || /^[\s\d.)\-+*>]*/.exec(s.text)[0].length >= l.to) for (let e = 0, t = c.length - 1; e <= t; e++) p += e == t && !f ? c[e].marker(i, 1) : c[e].blank(e < t ? ie(s.text, 4, c[e + 1].from) - p.length : null);
+			let m = o;
+			for (; m > s.from && /\s/.test(s.text.charAt(m - s.from - 1));) m--;
+			return p = ds(p, t), ps(l.node, t.doc) && (p = ms(c, t, s) + t.lineBreak + p), d.push({
+				from: m,
+				to: o,
+				insert: t.lineBreak + p
+			}), {
+				range: w.cursor(m + p.length + 1),
+				changes: d
+			};
+		});
+		return !a && (n(t.update(o, {
+			scrollIntoView: !0,
+			userEvent: "input"
+		})), !0);
+	})()
 }, {
 	key: "Backspace",
 	run: ({ state: e, dispatch: t }) => {
 		let n = v(e), r = null, i = e.changeByRange((t) => {
 			let i = t.from, { doc: a } = e;
-			if (t.empty && is.isActiveAt(e, t.from)) {
-				let t = a.lineAt(i), r = ss(hs(n, i), a);
+			if (t.empty && as.isActiveAt(e, t.from)) {
+				let t = a.lineAt(i), r = cs(hs(n, i), a);
 				if (r.length) {
 					let n = r[r.length - 1], a = n.to - n.spaceAfter.length + +!!n.spaceAfter;
 					if (i - t.from > a && !/\S/.test(t.text.slice(a, i - t.from))) return {
@@ -8827,7 +8841,7 @@ var gs = [{
 						let r = t.from + n.from;
 						if (n.item && n.node.from < n.item.from && /\S/.test(t.text.slice(n.from, n.to))) {
 							let i = n.blank(ie(t.text, 4, n.to) - ie(t.text, 4, n.from));
-							return r == t.from && (i = us(i, e)), {
+							return r == t.from && (i = ds(i, e)), {
 								range: w.cursor(r + i.length),
 								changes: {
 									from: r,
@@ -8855,16 +8869,16 @@ var gs = [{
 	}
 }], _s = /*@__PURE__*/ Ge({ matchClosingTags: !1 });
 function vs(e = {}) {
-	let { codeLanguages: t, defaultCodeLanguage: n, addKeymap: r = !0, base: { parser: i } = rs, completeHTMLTags: a = !0, pasteURLAsLink: o = !0, htmlTagLanguage: s = _s } = e;
+	let { codeLanguages: t, defaultCodeLanguage: n, addKeymap: r = !0, base: { parser: i } = is, completeHTMLTags: a = !0, pasteURLAsLink: o = !0, htmlTagLanguage: s = _s } = e;
 	if (!(i instanceof Ja)) throw RangeError("Base parser provided to `markdown` should be a Markdown parser");
-	let c = e.extensions ? [e.extensions] : [], l = [s.support, ts], u;
-	o && l.push(Cs), n instanceof Ne ? (l.push(n.support), u = n.language) : n && (u = n);
-	let d = t || u ? as(t, u) : void 0;
-	c.push(To({
+	let c = e.extensions ? [e.extensions] : [], l = [s.support, ns], u;
+	o && l.push(ws), n instanceof Ne ? (l.push(n.support), u = n.language) : n && (u = n);
+	let d = t || u ? os(t, u) : void 0;
+	c.push(Eo({
 		codeParser: d,
 		htmlParser: s.language.parser
 	})), r && l.push(x.high(Ee.of(gs)));
-	let f = ns(i.configure(c));
+	let f = rs(i.configure(c));
 	return a && l.push(f.data.of({ autocomplete: ys })), new Ne(f, l);
 }
 function ys(e) {
@@ -8888,20 +8902,27 @@ function xs() {
 	let e = Ke(new We(we.create({ extensions: _s }), 0, !0));
 	return bs = e ? e.options : [];
 }
-var Ss = /code|horizontalrule|html|link|comment|processing|escape|entity|image|mark|url/i, Cs = /*@__PURE__*/ D.domEventHandlers({ paste: (e, t) => {
+var Ss = /link|processing|image|url/i;
+function Cs(e, t) {
+	let { from: n, to: r } = e;
+	if (r <= t.from || n >= t.to || n < t.from && r > t.to) return !1;
+	let i = e.node, a = i.firstChild, o = i.lastChild;
+	return a && o && a.from == n && o.to == r && /Mark/.test(a.name) && o.name == a.name && (n = a.to, r = o.from), (t.from < n || t.to > r) && (n < t.from || r > t.to);
+}
+var ws = /*@__PURE__*/ D.domEventHandlers({ paste: (e, t) => {
 	let { main: n } = t.state.selection;
 	if (n.empty) return !1;
 	let r = e.clipboardData?.getData("text/plain");
-	if (!r || !/^(https?:\/\/|mailto:|xmpp:|www\.)/.test(r) || (/^www\./.test(r) && (r = "https://" + r), !is.isActiveAt(t.state, n.from, 1))) return !1;
+	if (!r || !/^(https?:\/\/|mailto:|xmpp:|www\.)/.test(r) || (/^www\./.test(r) && (r = "https://" + r), !as.isActiveAt(t.state, n.from, 1))) return !1;
 	let i = v(t.state), a = !1;
 	return i.iterate({
 		from: n.from,
 		to: n.to,
 		enter: (e) => {
-			(e.from > n.from || Ss.test(e.name)) && (a = !0);
+			(Ss.test(e.name) || Cs(e, n)) && (a = !0);
 		},
 		leave: (e) => {
-			e.to < n.to && (a = !0);
+			(Ss.test(e.name) || Cs(e, n)) && (a = !0);
 		}
 	}), !a && (t.dispatch({
 		changes: [{
@@ -8919,10 +8940,10 @@ var Ss = /code|horizontalrule|html|link|comment|processing|escape|entity|image|m
 function X(e) {
 	return new Ne(ge.define(e));
 }
-function ws(e) {
-	return import("./dist-CId21IUZ.js").then((t) => t.sql({ dialect: t[e] }));
+function Ts(e) {
+	return import("./dist-KKpWa-V_.js").then((t) => t.sql({ dialect: t[e] }));
 }
-var Ts = [
+var Es = [
 	/*@__PURE__*/ I.of({
 		name: "C",
 		extensions: [
@@ -8931,7 +8952,7 @@ var Ts = [
 			"ino"
 		],
 		load() {
-			return import("./dist-CdMykg_c.js").then((e) => e.cpp());
+			return import("./dist-DmWMCjSY.js").then((e) => e.cpp());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -8948,7 +8969,7 @@ var Ts = [
 			"hxx"
 		],
 		load() {
-			return import("./dist-CdMykg_c.js").then((e) => e.cpp());
+			return import("./dist-DmWMCjSY.js").then((e) => e.cpp());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -8956,21 +8977,21 @@ var Ts = [
 		alias: ["cassandra"],
 		extensions: ["cql"],
 		load() {
-			return ws("Cassandra");
+			return Ts("Cassandra");
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "CSS",
 		extensions: ["css"],
 		load() {
-			return import("./dist-CWaojJjG.js").then((e) => e.i).then((e) => e.css());
+			return import("./dist-B-YxWP9k.js").then((e) => e.i).then((e) => e.css());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Go",
 		extensions: ["go"],
 		load() {
-			return import("./dist-BtNP9pkG.js").then((e) => e.go());
+			return import("./dist-D6faN6fb.js").then((e) => e.go());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -8983,14 +9004,14 @@ var Ts = [
 			"hbs"
 		],
 		load() {
-			return import("./dist-CFNogxbL.js").then((e) => e.t).then((e) => e.html());
+			return import("./dist-D0DVmSi1.js").then((e) => e.t).then((e) => e.html());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Java",
 		extensions: ["java"],
 		load() {
-			return import("./dist-CLbAvzqw.js").then((e) => e.java());
+			return import("./dist-BpvAD2w_.js").then((e) => e.java());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9006,7 +9027,7 @@ var Ts = [
 			"cjs"
 		],
 		load() {
-			return import("./dist-DAPRs_Td.js").then((e) => e.t).then((e) => e.javascript());
+			return import("./dist-8fNSTJh_.js").then((e) => e.t).then((e) => e.javascript());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9017,7 +9038,7 @@ var Ts = [
 			"jinja2"
 		],
 		load() {
-			return import("./dist-BJEG01e2.js").then((e) => e.jinja());
+			return import("./dist-DtVYGrT_.js").then((e) => e.jinja());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9025,34 +9046,34 @@ var Ts = [
 		alias: ["json5"],
 		extensions: ["json", "map"],
 		load() {
-			return import("./dist-qXnv_hpa.js").then((e) => e.json());
+			return import("./dist-BYnHHlYP.js").then((e) => e.json());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "JSX",
 		extensions: ["jsx"],
 		load() {
-			return import("./dist-DAPRs_Td.js").then((e) => e.t).then((e) => e.javascript({ jsx: !0 }));
+			return import("./dist-8fNSTJh_.js").then((e) => e.t).then((e) => e.javascript({ jsx: !0 }));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "LESS",
 		extensions: ["less"],
 		load() {
-			return import("./dist-BvE6ZPeN.js").then((e) => e.less());
+			return import("./dist-Mw6p42QR.js").then((e) => e.less());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Liquid",
 		extensions: ["liquid"],
 		load() {
-			return import("./dist-BsJ40CB_.js").then((e) => e.liquid());
+			return import("./dist-VYfX65we.js").then((e) => e.liquid());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "MariaDB SQL",
 		load() {
-			return ws("MariaSQL");
+			return Ts("MariaSQL");
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9063,19 +9084,19 @@ var Ts = [
 			"mkd"
 		],
 		load() {
-			return Promise.resolve().then(() => Jo).then((e) => e.markdown());
+			return Promise.resolve().then(() => Yo).then((e) => e.markdown());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "MS SQL",
 		load() {
-			return ws("MSSQL");
+			return Ts("MSSQL");
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "MySQL",
 		load() {
-			return ws("MySQL");
+			return Ts("MySQL");
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9089,20 +9110,20 @@ var Ts = [
 			"phtml"
 		],
 		load() {
-			return import("./dist-BK5bcP2g.js").then((e) => e.php());
+			return import("./dist-ClzaexhE.js").then((e) => e.php());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "PLSQL",
 		extensions: ["pls"],
 		load() {
-			return ws("PLSQL");
+			return Ts("PLSQL");
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "PostgreSQL",
 		load() {
-			return ws("PostgreSQL");
+			return Ts("PostgreSQL");
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9115,48 +9136,48 @@ var Ts = [
 		],
 		filename: /^(BUCK|BUILD)$/,
 		load() {
-			return import("./dist-5V-KiROT.js").then((e) => e.python());
+			return import("./dist-xWBMbXyq.js").then((e) => e.python());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Rust",
 		extensions: ["rs"],
 		load() {
-			return import("./dist-BIcxeo3_.js").then((e) => e.rust());
+			return import("./dist--djUTNmc.js").then((e) => e.rust());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Sass",
 		extensions: ["sass"],
 		load() {
-			return import("./dist-CoHJJMD-.js").then((e) => e.sass({ indented: !0 }));
+			return import("./dist-C4N5CXEi.js").then((e) => e.sass({ indented: !0 }));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "SCSS",
 		extensions: ["scss"],
 		load() {
-			return import("./dist-CoHJJMD-.js").then((e) => e.sass());
+			return import("./dist-C4N5CXEi.js").then((e) => e.sass());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "SQL",
 		extensions: ["sql"],
 		load() {
-			return ws("StandardSQL");
+			return Ts("StandardSQL");
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "SQLite",
 		load() {
-			return ws("SQLite");
+			return Ts("SQLite");
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "TSX",
 		extensions: ["tsx"],
 		load() {
-			return import("./dist-DAPRs_Td.js").then((e) => e.t).then((e) => e.javascript({
+			return import("./dist-8fNSTJh_.js").then((e) => e.t).then((e) => e.javascript({
 				jsx: !0,
 				typescript: !0
 			}));
@@ -9171,14 +9192,14 @@ var Ts = [
 			"cts"
 		],
 		load() {
-			return import("./dist-DAPRs_Td.js").then((e) => e.t).then((e) => e.javascript({ typescript: !0 }));
+			return import("./dist-8fNSTJh_.js").then((e) => e.t).then((e) => e.javascript({ typescript: !0 }));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "WebAssembly",
 		extensions: ["wat", "wast"],
 		load() {
-			return import("./dist-CwTqsF5V.js").then((e) => e.wast());
+			return import("./dist-V5SVir7a.js").then((e) => e.wast());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9195,7 +9216,7 @@ var Ts = [
 			"svg"
 		],
 		load() {
-			return import("./dist-Bz3ZMNd5.js").then((e) => e.xml());
+			return import("./dist-B-f4Qf3w.js").then((e) => e.xml());
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9203,14 +9224,14 @@ var Ts = [
 		alias: ["yml"],
 		extensions: ["yaml", "yml"],
 		load() {
-			return import("./dist-CLfCqZKg.js").then((e) => e.yaml());
+			return import("./dist-CC-aE6Uv.js").then((e) => e.yaml());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "APL",
 		extensions: ["dyalog", "apl"],
 		load() {
-			return import("./apl-Bwg4t5ut.js").then((e) => X(e.apl));
+			return import("./apl-DrCVcEYV.js").then((e) => X(e.apl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9222,35 +9243,35 @@ var Ts = [
 			"sig"
 		],
 		load() {
-			return import("./asciiarmor-DqiDlPU9.js").then((e) => X(e.asciiArmor));
+			return import("./asciiarmor--jYAF5RU.js").then((e) => X(e.asciiArmor));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "ASN.1",
 		extensions: ["asn", "asn1"],
 		load() {
-			return import("./asn1-D7kq4bPz.js").then((e) => X(e.asn1({})));
+			return import("./asn1-Dvutzl9u.js").then((e) => X(e.asn1({})));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Asterisk",
 		filename: /^extensions\.conf$/i,
 		load() {
-			return import("./asterisk-C-HFuWx_.js").then((e) => X(e.asterisk));
+			return import("./asterisk-ClH0bVsE.js").then((e) => X(e.asterisk));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Brainfuck",
 		extensions: ["b", "bf"],
 		load() {
-			return import("./brainfuck-CB3CA1OL.js").then((e) => X(e.brainfuck));
+			return import("./brainfuck-BK5fO_3I.js").then((e) => X(e.brainfuck));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Cobol",
 		extensions: ["cob", "cpy"],
 		load() {
-			return import("./cobol-C4H-ofix.js").then((e) => X(e.cobol));
+			return import("./cobol-CvN-TCDF.js").then((e) => X(e.cobol));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9258,7 +9279,7 @@ var Ts = [
 		alias: ["csharp", "cs"],
 		extensions: ["cs"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.csharp));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.csharp));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9269,21 +9290,21 @@ var Ts = [
 			"cljx"
 		],
 		load() {
-			return import("./clojure-BKF0CTY3.js").then((e) => X(e.clojure));
+			return import("./clojure-BbH72UiX.js").then((e) => X(e.clojure));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "ClojureScript",
 		extensions: ["cljs"],
 		load() {
-			return import("./clojure-BKF0CTY3.js").then((e) => X(e.clojure));
+			return import("./clojure-BbH72UiX.js").then((e) => X(e.clojure));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Closure Stylesheets (GSS)",
 		extensions: ["gss"],
 		load() {
-			return import("./css-CpWeVs8D.js").then((e) => X(e.gss));
+			return import("./css-5JBZw31G.js").then((e) => X(e.gss));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9291,7 +9312,7 @@ var Ts = [
 		extensions: ["cmake", "cmake.in"],
 		filename: /^CMakeLists\.txt$/,
 		load() {
-			return import("./cmake-BlEVAy8R.js").then((e) => X(e.cmake));
+			return import("./cmake-B9IdaSPr.js").then((e) => X(e.cmake));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9299,7 +9320,7 @@ var Ts = [
 		alias: ["coffee", "coffee-script"],
 		extensions: ["coffee"],
 		load() {
-			return import("./coffeescript-BWjnJyXa.js").then((e) => X(e.coffeeScript));
+			return import("./coffeescript-B5BMW1Zv.js").then((e) => X(e.coffeeScript));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9311,14 +9332,14 @@ var Ts = [
 			"el"
 		],
 		load() {
-			return import("./commonlisp-CYsUNTnM.js").then((e) => X(e.commonLisp));
+			return import("./commonlisp-BG57Fq1h.js").then((e) => X(e.commonLisp));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Cypher",
 		extensions: ["cyp", "cypher"],
 		load() {
-			return import("./cypher-CQwGGT7L.js").then((e) => X(e.cypher));
+			return import("./cypher-BvHgbD1i.js").then((e) => X(e.cypher));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9329,49 +9350,49 @@ var Ts = [
 			"pxi"
 		],
 		load() {
-			return import("./python-B6tAR4bs.js").then((e) => X(e.cython));
+			return import("./python-2XnHxfWN.js").then((e) => X(e.cython));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Crystal",
 		extensions: ["cr"],
 		load() {
-			return import("./crystal-DTHlq-v_.js").then((e) => X(e.crystal));
+			return import("./crystal-Cb3k3kOy.js").then((e) => X(e.crystal));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "D",
 		extensions: ["d"],
 		load() {
-			return import("./d-FgiB3IZB.js").then((e) => X(e.d));
+			return import("./d-HNdhtFqN.js").then((e) => X(e.d));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Dart",
 		extensions: ["dart"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.dart));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.dart));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "diff",
 		extensions: ["diff", "patch"],
 		load() {
-			return import("./diff-CwTRvSCp.js").then((e) => X(e.diff));
+			return import("./diff-CdDMco-M.js").then((e) => X(e.diff));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Dockerfile",
 		filename: /^Dockerfile$/,
 		load() {
-			return import("./dockerfile-PtpAjEje.js").then((e) => X(e.dockerFile));
+			return import("./dockerfile-DOlfX7SU.js").then((e) => X(e.dockerFile));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "DTD",
 		extensions: ["dtd"],
 		load() {
-			return import("./dtd-CS3VxaDI.js").then((e) => X(e.dtd));
+			return import("./dtd-BDl-ddJs.js").then((e) => X(e.dtd));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9382,67 +9403,67 @@ var Ts = [
 			"intr"
 		],
 		load() {
-			return import("./dylan-Whxzyhc7.js").then((e) => X(e.dylan));
+			return import("./dylan-B-QpLBv2.js").then((e) => X(e.dylan));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "EBNF",
 		load() {
-			return import("./ebnf-CkeRfwsT.js").then((e) => X(e.ebnf));
+			return import("./ebnf-C3u_Wi46.js").then((e) => X(e.ebnf));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "ECL",
 		extensions: ["ecl"],
 		load() {
-			return import("./ecl-uplYQl27.js").then((e) => X(e.ecl));
+			return import("./ecl-xCJDwcz8.js").then((e) => X(e.ecl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "edn",
 		extensions: ["edn"],
 		load() {
-			return import("./clojure-BKF0CTY3.js").then((e) => X(e.clojure));
+			return import("./clojure-BbH72UiX.js").then((e) => X(e.clojure));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Eiffel",
 		extensions: ["e"],
 		load() {
-			return import("./eiffel-1yokOq7s.js").then((e) => X(e.eiffel));
+			return import("./eiffel-DNiFsAfu.js").then((e) => X(e.eiffel));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Elm",
 		extensions: ["elm"],
 		load() {
-			return import("./elm-DMToq52d.js").then((e) => X(e.elm));
+			return import("./elm-D1VqQsf9.js").then((e) => X(e.elm));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Erlang",
 		extensions: ["erl"],
 		load() {
-			return import("./erlang-BMH8KcgA.js").then((e) => X(e.erlang));
+			return import("./erlang-CJC6jGiP.js").then((e) => X(e.erlang));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Esper",
 		load() {
-			return import("./sql-Be2bUcEC.js").then((e) => X(e.esper));
+			return import("./sql-DRWo43a4.js").then((e) => X(e.esper));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Factor",
 		extensions: ["factor"],
 		load() {
-			return import("./factor-BrhQRpD8.js").then((e) => X(e.factor));
+			return import("./factor-Wqtocc58.js").then((e) => X(e.factor));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "FCL",
 		load() {
-			return import("./fcl-Bg0DhjsH.js").then((e) => X(e.fcl));
+			return import("./fcl-CCV1T6gY.js").then((e) => X(e.fcl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9453,7 +9474,7 @@ var Ts = [
 			"4th"
 		],
 		load() {
-			return import("./forth-BHCY4zYO.js").then((e) => X(e.forth));
+			return import("./forth-BRvH3dyG.js").then((e) => X(e.forth));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9466,7 +9487,7 @@ var Ts = [
 			"f95"
 		],
 		load() {
-			return import("./fortran-C9JM-QMU.js").then((e) => X(e.fortran));
+			return import("./fortran-D268pj7u.js").then((e) => X(e.fortran));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9474,21 +9495,21 @@ var Ts = [
 		alias: ["fsharp"],
 		extensions: ["fs"],
 		load() {
-			return import("./mllike-BR_DHzUX.js").then((e) => X(e.fSharp));
+			return import("./mllike-D7lEBx72.js").then((e) => X(e.fSharp));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Gas",
 		extensions: ["s"],
 		load() {
-			return import("./gas-BlEbytOd.js").then((e) => X(e.gas));
+			return import("./gas-B1M1NQfS.js").then((e) => X(e.gas));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Gherkin",
 		extensions: ["feature"],
 		load() {
-			return import("./gherkin-eseYvsxh.js").then((e) => X(e.gherkin));
+			return import("./gherkin-BAweJ7XH.js").then((e) => X(e.gherkin));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9496,41 +9517,41 @@ var Ts = [
 		extensions: ["groovy", "gradle"],
 		filename: /^Jenkinsfile$/,
 		load() {
-			return import("./groovy-X4qj_hBx.js").then((e) => X(e.groovy));
+			return import("./groovy-2aPvjROB.js").then((e) => X(e.groovy));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Haskell",
 		extensions: ["hs"],
 		load() {
-			return import("./haskell-DllZryA4.js").then((e) => X(e.haskell));
+			return import("./haskell-XuxlNt8M.js").then((e) => X(e.haskell));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Haxe",
 		extensions: ["hx"],
 		load() {
-			return import("./haxe-GXX-Fnib.js").then((e) => X(e.haxe));
+			return import("./haxe-DMHmEp68.js").then((e) => X(e.haxe));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "HXML",
 		extensions: ["hxml"],
 		load() {
-			return import("./haxe-GXX-Fnib.js").then((e) => X(e.hxml));
+			return import("./haxe-DMHmEp68.js").then((e) => X(e.hxml));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "HTTP",
 		load() {
-			return import("./http-DTNSWcH5.js").then((e) => X(e.http));
+			return import("./http-B6Y9b-wG.js").then((e) => X(e.http));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "IDL",
 		extensions: ["pro"],
 		load() {
-			return import("./idl-CETF4lnQ.js").then((e) => X(e.idl));
+			return import("./idl-BraflMhs.js").then((e) => X(e.idl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9538,21 +9559,21 @@ var Ts = [
 		alias: ["jsonld"],
 		extensions: ["jsonld"],
 		load() {
-			return import("./javascript-VpgpdL9T.js").then((e) => X(e.jsonld));
+			return import("./javascript-IwXhm8BZ.js").then((e) => X(e.jsonld));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Julia",
 		extensions: ["jl"],
 		load() {
-			return import("./julia-CoDaviHx.js").then((e) => X(e.julia));
+			return import("./julia-BC5Dbd8r.js").then((e) => X(e.julia));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Kotlin",
 		extensions: ["kt", "kts"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.kotlin));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.kotlin));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9560,21 +9581,21 @@ var Ts = [
 		alias: ["ls"],
 		extensions: ["ls"],
 		load() {
-			return import("./livescript-BUEop3g8.js").then((e) => X(e.liveScript));
+			return import("./livescript-FS8KLPt6.js").then((e) => X(e.liveScript));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Lua",
 		extensions: ["lua"],
 		load() {
-			return import("./lua-BaZZNKxs.js").then((e) => X(e.lua));
+			return import("./lua-D5l9Gm9r.js").then((e) => X(e.lua));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "mIRC",
 		extensions: ["mrc"],
 		load() {
-			return import("./mirc-w55yIC50.js").then((e) => X(e.mirc));
+			return import("./mirc-Bl1rLLp4.js").then((e) => X(e.mirc));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9586,49 +9607,49 @@ var Ts = [
 			"wls"
 		],
 		load() {
-			return import("./mathematica-Dr3Ni27Z.js").then((e) => X(e.mathematica));
+			return import("./mathematica-DbANuUlc.js").then((e) => X(e.mathematica));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Modelica",
 		extensions: ["mo"],
 		load() {
-			return import("./modelica-Cb1yRegO.js").then((e) => X(e.modelica));
+			return import("./modelica-pr150qYT.js").then((e) => X(e.modelica));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "MUMPS",
 		extensions: ["mps"],
 		load() {
-			return import("./mumps-Dl6mca8a.js").then((e) => X(e.mumps));
+			return import("./mumps-tZJaKaWg.js").then((e) => X(e.mumps));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Mbox",
 		extensions: ["mbox"],
 		load() {
-			return import("./mbox-Dl3LwHHE.js").then((e) => X(e.mbox));
+			return import("./mbox-BH4GVHEG.js").then((e) => X(e.mbox));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Nginx",
 		filename: /nginx.*\.conf$/i,
 		load() {
-			return import("./nginx-EadRr203.js").then((e) => X(e.nginx));
+			return import("./nginx-Bq9J4Uzt.js").then((e) => X(e.nginx));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "NSIS",
 		extensions: ["nsh", "nsi"],
 		load() {
-			return import("./nsis-ONW58UB5.js").then((e) => X(e.nsis));
+			return import("./nsis-BcusElwE.js").then((e) => X(e.nsis));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "NTriples",
 		extensions: ["nt", "nq"],
 		load() {
-			return import("./ntriples-CBnTIBVw.js").then((e) => X(e.ntriples));
+			return import("./ntriples-5UrNHuae.js").then((e) => X(e.ntriples));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9636,7 +9657,7 @@ var Ts = [
 		alias: ["objective-c", "objc"],
 		extensions: ["m"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.objectiveC));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.objectiveC));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9644,7 +9665,7 @@ var Ts = [
 		alias: ["objective-c++", "objc++"],
 		extensions: ["mm"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.objectiveCpp));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.objectiveCpp));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9656,42 +9677,42 @@ var Ts = [
 			"mly"
 		],
 		load() {
-			return import("./mllike-BR_DHzUX.js").then((e) => X(e.oCaml));
+			return import("./mllike-D7lEBx72.js").then((e) => X(e.oCaml));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Octave",
 		extensions: ["m"],
 		load() {
-			return import("./octave-Cnec-nOC.js").then((e) => X(e.octave));
+			return import("./octave-CrWLcWS4.js").then((e) => X(e.octave));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Oz",
 		extensions: ["oz"],
 		load() {
-			return import("./oz-pMlpT9vN.js").then((e) => X(e.oz));
+			return import("./oz-C-W6Jemb.js").then((e) => X(e.oz));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Pascal",
 		extensions: ["p", "pas"],
 		load() {
-			return import("./pascal-CvtYvgLK.js").then((e) => X(e.pascal));
+			return import("./pascal-C_b565KQ.js").then((e) => X(e.pascal));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Perl",
 		extensions: ["pl", "pm"],
 		load() {
-			return import("./perl-L97Jz6N_.js").then((e) => X(e.perl));
+			return import("./perl-DAM4Svce.js").then((e) => X(e.perl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Pig",
 		extensions: ["pig"],
 		load() {
-			return import("./pig-Bo4iL-HU.js").then((e) => X(e.pig));
+			return import("./pig-HbWGHCHP.js").then((e) => X(e.pig));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9702,7 +9723,7 @@ var Ts = [
 			"psm1"
 		],
 		load() {
-			return import("./powershell-CReaH5rq.js").then((e) => X(e.powerShell));
+			return import("./powershell-YkZpx1PN.js").then((e) => X(e.powerShell));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9714,14 +9735,14 @@ var Ts = [
 			"in"
 		],
 		load() {
-			return import("./properties-DcuFwhLi.js").then((e) => X(e.properties));
+			return import("./properties-BwrP7evK.js").then((e) => X(e.properties));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "ProtoBuf",
 		extensions: ["proto"],
 		load() {
-			return import("./protobuf-BE4ibgss.js").then((e) => X(e.protobuf));
+			return import("./protobuf-Cw2oDHIH.js").then((e) => X(e.protobuf));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9729,21 +9750,21 @@ var Ts = [
 		alias: ["jade"],
 		extensions: ["pug", "jade"],
 		load() {
-			return import("./pug-HdF9x6rx.js").then((e) => X(e.pug));
+			return import("./pug-BP3e7FoF.js").then((e) => X(e.pug));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Puppet",
 		extensions: ["pp"],
 		load() {
-			return import("./puppet-DUwITFSq.js").then((e) => X(e.puppet));
+			return import("./puppet-BBBHNsWN.js").then((e) => X(e.puppet));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Q",
 		extensions: ["q"],
 		load() {
-			return import("./q-DPhGV4XP.js").then((e) => X(e.q));
+			return import("./q-Clvxf3Tk.js").then((e) => X(e.q));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9751,20 +9772,20 @@ var Ts = [
 		alias: ["rscript"],
 		extensions: ["r", "R"],
 		load() {
-			return import("./r-BXkpaaJg.js").then((e) => X(e.r));
+			return import("./r-WTJ9moz-.js").then((e) => X(e.r));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "RPM Changes",
 		load() {
-			return import("./rpm-COHzlupK.js").then((e) => X(e.rpmChanges));
+			return import("./rpm-DNm0oy0r.js").then((e) => X(e.rpmChanges));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "RPM Spec",
 		extensions: ["spec"],
 		load() {
-			return import("./rpm-COHzlupK.js").then((e) => X(e.rpmSpec));
+			return import("./rpm-DNm0oy0r.js").then((e) => X(e.rpmSpec));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9779,28 +9800,28 @@ var Ts = [
 		extensions: ["rb"],
 		filename: /^(Gemfile|Rakefile)$/,
 		load() {
-			return import("./ruby-Bel8jr9q.js").then((e) => X(e.ruby));
+			return import("./ruby-Cq1foBgj.js").then((e) => X(e.ruby));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "SAS",
 		extensions: ["sas"],
 		load() {
-			return import("./sas-CfoQyzvT.js").then((e) => X(e.sas));
+			return import("./sas-NDEvChuf.js").then((e) => X(e.sas));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Scala",
 		extensions: ["scala"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.scala));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.scala));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Scheme",
 		extensions: ["scm", "ss"],
 		load() {
-			return import("./scheme-BES2NXE8.js").then((e) => X(e.scheme));
+			return import("./scheme-Cr85pbzL.js").then((e) => X(e.scheme));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9817,27 +9838,27 @@ var Ts = [
 		],
 		filename: /^PKGBUILD$/,
 		load() {
-			return import("./shell-DmJOYhyF.js").then((e) => X(e.shell));
+			return import("./shell-CWbsAJ4w.js").then((e) => X(e.shell));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Sieve",
 		extensions: ["siv", "sieve"],
 		load() {
-			return import("./sieve-BW6V2cR8.js").then((e) => X(e.sieve));
+			return import("./sieve-Duo3cwjl.js").then((e) => X(e.sieve));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Smalltalk",
 		extensions: ["st"],
 		load() {
-			return import("./smalltalk-DEJHJrQ5.js").then((e) => X(e.smalltalk));
+			return import("./smalltalk-DT_dxw-A.js").then((e) => X(e.smalltalk));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Solr",
 		load() {
-			return import("./solr-LC1tZiyB.js").then((e) => X(e.solr));
+			return import("./solr-7h-tYAPt.js").then((e) => X(e.solr));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9849,7 +9870,7 @@ var Ts = [
 			"smackspec"
 		],
 		load() {
-			return import("./mllike-BR_DHzUX.js").then((e) => X(e.sml));
+			return import("./mllike-D7lEBx72.js").then((e) => X(e.sml));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9857,41 +9878,41 @@ var Ts = [
 		alias: ["sparul"],
 		extensions: ["rq", "sparql"],
 		load() {
-			return import("./sparql-CzXuZbJ_.js").then((e) => X(e.sparql));
+			return import("./sparql-DeqLau8x.js").then((e) => X(e.sparql));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Spreadsheet",
 		alias: ["excel", "formula"],
 		load() {
-			return import("./spreadsheet-D0SKgT5l.js").then((e) => X(e.spreadsheet));
+			return import("./spreadsheet-9sQGV9no.js").then((e) => X(e.spreadsheet));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Squirrel",
 		extensions: ["nut"],
 		load() {
-			return import("./clike-BhWSKbxt.js").then((e) => X(e.squirrel));
+			return import("./clike-fNimqkYu.js").then((e) => X(e.squirrel));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Stylus",
 		extensions: ["styl"],
 		load() {
-			return import("./stylus-BgPzOBhT.js").then((e) => X(e.stylus));
+			return import("./stylus-BFrqe8ef.js").then((e) => X(e.stylus));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Swift",
 		extensions: ["swift"],
 		load() {
-			return import("./swift-i7sxUrgG.js").then((e) => X(e.swift));
+			return import("./swift-_dHICtSl.js").then((e) => X(e.swift));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "sTeX",
 		load() {
-			return import("./stex-BWdK5tSu.js").then((e) => X(e.stex));
+			return import("./stex-CJ-Zey-S.js").then((e) => X(e.stex));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9903,7 +9924,7 @@ var Ts = [
 			"tex"
 		],
 		load() {
-			return import("./stex-BWdK5tSu.js").then((e) => X(e.stex));
+			return import("./stex-CJ-Zey-S.js").then((e) => X(e.stex));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9914,40 +9935,40 @@ var Ts = [
 			"svh"
 		],
 		load() {
-			return import("./verilog-D6lJ75x0.js").then((e) => X(e.verilog));
+			return import("./verilog-BFfeM0qI.js").then((e) => X(e.verilog));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Tcl",
 		extensions: ["tcl"],
 		load() {
-			return import("./tcl-CxQVaRIz.js").then((e) => X(e.tcl));
+			return import("./tcl-P6wyXr--.js").then((e) => X(e.tcl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Textile",
 		extensions: ["textile"],
 		load() {
-			return import("./textile-B-gfu6de.js").then((e) => X(e.textile));
+			return import("./textile-B63gfzcM.js").then((e) => X(e.textile));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "TiddlyWiki",
 		load() {
-			return import("./tiddlywiki-BAxB7rpO.js").then((e) => X(e.tiddlyWiki));
+			return import("./tiddlywiki-BfTpZ5ii.js").then((e) => X(e.tiddlyWiki));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Tiki wiki",
 		load() {
-			return import("./tiki-w-wWsXqw.js").then((e) => X(e.tiki));
+			return import("./tiki-CZMUbVQF.js").then((e) => X(e.tiki));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "TOML",
 		extensions: ["toml"],
 		load() {
-			return import("./toml-w97zZfFO.js").then((e) => X(e.toml));
+			return import("./toml-F9Rs-Yh9.js").then((e) => X(e.toml));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9964,7 +9985,7 @@ var Ts = [
 			"9"
 		],
 		load() {
-			return import("./troff-BzbWblBp.js").then((e) => X(e.troff));
+			return import("./troff-gmRg-UCY.js").then((e) => X(e.troff));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -9975,63 +9996,63 @@ var Ts = [
 			"ttcnpp"
 		],
 		load() {
-			return import("./ttcn-MNdE4eaE.js").then((e) => X(e.ttcn));
+			return import("./ttcn-Dry-cf_J.js").then((e) => X(e.ttcn));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "TTCN_CFG",
 		extensions: ["cfg"],
 		load() {
-			return import("./ttcn-cfg-BOZiVINL.js").then((e) => X(e.ttcnCfg));
+			return import("./ttcn-cfg-Ba-zdMH9.js").then((e) => X(e.ttcnCfg));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Turtle",
 		extensions: ["ttl"],
 		load() {
-			return import("./turtle-BbgAZiZS.js").then((e) => X(e.turtle));
+			return import("./turtle-B0XdeevU.js").then((e) => X(e.turtle));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Web IDL",
 		extensions: ["webidl"],
 		load() {
-			return import("./webidl-CluqiTcT.js").then((e) => X(e.webIDL));
+			return import("./webidl-DTZO5TWU.js").then((e) => X(e.webIDL));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "VB.NET",
 		extensions: ["vb"],
 		load() {
-			return import("./vb-BUJggU2K.js").then((e) => X(e.vb));
+			return import("./vb-DihJgDx_.js").then((e) => X(e.vb));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "VBScript",
 		extensions: ["vbs"],
 		load() {
-			return import("./vbscript-DRP-i-VI.js").then((e) => X(e.vbScript));
+			return import("./vbscript-CEh1njdj.js").then((e) => X(e.vbScript));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Velocity",
 		extensions: ["vtl"],
 		load() {
-			return import("./velocity-DLl17yuz.js").then((e) => X(e.velocity));
+			return import("./velocity-D67WikPA.js").then((e) => X(e.velocity));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Verilog",
 		extensions: ["v"],
 		load() {
-			return import("./verilog-D6lJ75x0.js").then((e) => X(e.verilog));
+			return import("./verilog-BFfeM0qI.js").then((e) => X(e.verilog));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "VHDL",
 		extensions: ["vhd", "vhdl"],
 		load() {
-			return import("./vhdl-NgB-gJtD.js").then((e) => X(e.vhdl));
+			return import("./vhdl-DpqJ5C3s.js").then((e) => X(e.vhdl));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -10044,21 +10065,21 @@ var Ts = [
 			"xqy"
 		],
 		load() {
-			return import("./xquery-B6kADbzK.js").then((e) => X(e.xQuery));
+			return import("./xquery-Dqgk2HWC.js").then((e) => X(e.xQuery));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Yacas",
 		extensions: ["ys"],
 		load() {
-			return import("./yacas-Cxwunylf.js").then((e) => X(e.yacas));
+			return import("./yacas-DX_ejRyD.js").then((e) => X(e.yacas));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Z80",
 		extensions: ["z80"],
 		load() {
-			return import("./z80-BXBW2vc8.js").then((e) => X(e.z80));
+			return import("./z80-DAY16zMn.js").then((e) => X(e.z80));
 		}
 	}),
 	/*@__PURE__*/ I.of({
@@ -10069,46 +10090,46 @@ var Ts = [
 			"msc"
 		],
 		load() {
-			return import("./mscgen-KT9cGMH3.js").then((e) => X(e.mscgen));
+			return import("./mscgen-D4cBSRMf.js").then((e) => X(e.mscgen));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Xù",
 		extensions: ["xu"],
 		load() {
-			return import("./mscgen-KT9cGMH3.js").then((e) => X(e.xu));
+			return import("./mscgen-D4cBSRMf.js").then((e) => X(e.xu));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "MsGenny",
 		extensions: ["msgenny"],
 		load() {
-			return import("./mscgen-KT9cGMH3.js").then((e) => X(e.msgenny));
+			return import("./mscgen-D4cBSRMf.js").then((e) => X(e.msgenny));
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Vue",
 		extensions: ["vue"],
 		load() {
-			return import("./dist-DgdOdc8K.js").then((e) => e.vue());
+			return import("./dist-DAIEsnKA.js").then((e) => e.vue());
 		}
 	}),
 	/*@__PURE__*/ I.of({
 		name: "Angular Template",
 		load() {
-			return import("./dist-BKAJTRM5.js").then((e) => e.angular());
+			return import("./dist-BXcCXRUm.js").then((e) => e.angular());
 		}
 	})
-], Es = class {
+], Ds = class {
 	constructor(e, t, n) {
 		this.from = e, this.to = t, this.diagnostic = n;
 	}
-}, Ds = class e {
+}, Os = class e {
 	constructor(e, t, n) {
 		this.diagnostics = e, this.panel = t, this.selected = n;
 	}
 	static init(t, n, r) {
-		let i = r.facet(Vs).markerFilter;
+		let i = r.facet(Hs).markerFilter;
 		i && (t = i(t, r));
 		let a = t.slice().sort((e, t) => e.from - t.from || e.to - t.to), o = new E(), s = [], c = 0, l = r.doc.iter(), u = 0, d = r.doc.length;
 		for (let e = 0;;) {
@@ -10142,9 +10163,9 @@ var Ts = [
 					e = u + l.value.length, u += l.value.length, l.next();
 				}
 			}
-			let f = Qs(s);
+			let f = $s(s);
 			if (i) o.add(n, n, N.widget({
-				widget: new Gs(f),
+				widget: new Ks(f),
 				diagnostics: s.slice()
 			}));
 			else {
@@ -10159,97 +10180,97 @@ var Ts = [
 			for (let e = 0; e < s.length; e++) s[e].to <= c && s.splice(e--, 1);
 		}
 		let f = o.finish();
-		return new e(f, n, Os(f));
+		return new e(f, n, ks(f));
 	}
 };
-function Os(e, t = null, n = 0) {
+function ks(e, t = null, n = 0) {
 	let r = null;
 	return e.between(n, 1e9, (e, n, { spec: i }) => {
 		if (!(t && i.diagnostics.indexOf(t) < 0)) {
-			if (!r) r = new Es(e, n, t || i.diagnostics[0]);
+			if (!r) r = new Ds(e, n, t || i.diagnostics[0]);
 			else if (i.diagnostics.indexOf(r.diagnostic) < 0) return !1;
-			else r = new Es(r.from, n, r.diagnostic);
+			else r = new Ds(r.from, n, r.diagnostic);
 		}
 	}), r;
 }
-function ks(e, t) {
-	let n = t.pos, r = t.end || n, i = e.state.facet(Vs).hideOn(e, n, r);
+function As(e, t) {
+	let n = t.pos, r = t.end || n, i = e.state.facet(Hs).hideOn(e, n, r);
 	if (i != null) return i;
 	let a = e.startState.doc.lineAt(t.pos);
-	return !!(e.effects.some((e) => e.is(js)) || e.changes.touchesRange(a.from, Math.max(a.to, r)));
+	return !!(e.effects.some((e) => e.is(Ms)) || e.changes.touchesRange(a.from, Math.max(a.to, r)));
 }
-function As(e, t) {
-	return e.field(Ps, !1) ? t : t.concat(g.appendConfig.of(ec));
+function js(e, t) {
+	return e.field(Fs, !1) ? t : t.concat(g.appendConfig.of(tc));
 }
-var js = /*@__PURE__*/ g.define(), Ms = /*@__PURE__*/ g.define(), Ns = /*@__PURE__*/ g.define(), Ps = /*@__PURE__*/ y.define({
+var Ms = /*@__PURE__*/ g.define(), Ns = /*@__PURE__*/ g.define(), Ps = /*@__PURE__*/ g.define(), Fs = /*@__PURE__*/ y.define({
 	create() {
-		return new Ds(N.none, null, null);
+		return new Os(N.none, null, null);
 	},
 	update(e, t) {
 		if (t.docChanged && e.diagnostics.size) {
 			let n = e.diagnostics.map(t.changes), r = null, i = e.panel;
 			if (e.selected) {
 				let i = t.changes.mapPos(e.selected.from, 1);
-				r = Os(n, e.selected.diagnostic, i) || Os(n, null, i);
+				r = ks(n, e.selected.diagnostic, i) || ks(n, null, i);
 			}
-			!n.size && i && t.state.facet(Vs).autoPanel && (i = null), e = new Ds(n, i, r);
+			!n.size && i && t.state.facet(Hs).autoPanel && (i = null), e = new Os(n, i, r);
 		}
-		for (let n of t.effects) if (n.is(js)) {
-			let r = t.state.facet(Vs).autoPanel ? n.value.length ? qs.open : null : e.panel;
-			e = Ds.init(n.value, r, t.state);
-		} else n.is(Ms) ? e = new Ds(e.diagnostics, n.value ? qs.open : null, e.selected) : n.is(Ns) && (e = new Ds(e.diagnostics, e.panel, n.value));
+		for (let n of t.effects) if (n.is(Ms)) {
+			let r = t.state.facet(Hs).autoPanel ? n.value.length ? Js.open : null : e.panel;
+			e = Os.init(n.value, r, t.state);
+		} else n.is(Ns) ? e = new Os(e.diagnostics, n.value ? Js.open : null, e.selected) : n.is(Ps) && (e = new Os(e.diagnostics, e.panel, n.value));
 		return e;
 	},
 	provide: (e) => [fe.from(e, (e) => e.panel), D.decorations.from(e, (e) => e.diagnostics)]
-}), Fs = /*@__PURE__*/ N.mark({ class: "cm-lintRange cm-lintRange-active" });
-function Is(e, t, n) {
-	let { diagnostics: r } = e.state.field(Ps), i, a = -1, o = -1;
+}), Is = /*@__PURE__*/ N.mark({ class: "cm-lintRange cm-lintRange-active" });
+function Ls(e, t, n) {
+	let { diagnostics: r } = e.state.field(Fs), i, a = -1, o = -1;
 	r.between(t - +(n < 0), t + +(n > 0), (e, r, { spec: s }) => {
 		if (t >= e && t <= r && (e == r || (t > e || n > 0) && (t < r || n < 0))) return i = s.diagnostics, a = e, o = r, !1;
 	});
-	let s = e.state.facet(Vs).tooltipFilter;
+	let s = e.state.facet(Hs).tooltipFilter;
 	return i && s && (i = s(i, e.state)), i ? {
 		pos: a,
 		end: o,
 		above: !0,
 		create() {
-			return { dom: Ls(e, i) };
+			return { dom: Rs(e, i) };
 		}
 	} : null;
 }
-function Ls(e, t) {
-	return k("ul", { class: "cm-tooltip-lint" }, t.map((t) => Ws(e, t, !1)));
+function Rs(e, t) {
+	return k("ul", { class: "cm-tooltip-lint" }, t.map((t) => Gs(e, t, !1)));
 }
-var Rs = (e) => {
-	let t = e.state.field(Ps, !1);
-	t && t.panel || e.dispatch({ effects: As(e.state, [Ms.of(!0)]) });
-	let n = Me(e, qs.open);
+var zs = (e) => {
+	let t = e.state.field(Fs, !1);
+	t && t.panel || e.dispatch({ effects: js(e.state, [Ns.of(!0)]) });
+	let n = Me(e, Js.open);
 	return n && n.dom.querySelector(".cm-panel-lint ul").focus(), !0;
-}, zs = (e) => {
-	let t = e.state.field(Ps, !1);
-	return !t || !t.panel ? !1 : (e.dispatch({ effects: Ms.of(!1) }), !0);
-}, Bs = [{
+}, Bs = (e) => {
+	let t = e.state.field(Fs, !1);
+	return !t || !t.panel ? !1 : (e.dispatch({ effects: Ns.of(!1) }), !0);
+}, Vs = [{
 	key: "Mod-Shift-m",
-	run: Rs,
+	run: zs,
 	preventDefault: !0
 }, {
 	key: "F8",
 	run: (e) => {
-		let t = e.state.field(Ps, !1);
+		let t = e.state.field(Fs, !1);
 		if (!t) return !1;
-		let n = e.state.selection.main, r = Os(t.diagnostics, null, n.to + 1);
-		return !r && (r = Os(t.diagnostics, null, 0), !r || r.from == n.from && r.to == n.to) ? !1 : (e.dispatch({
+		let n = e.state.selection.main, r = ks(t.diagnostics, null, n.to + 1);
+		return !r && (r = ks(t.diagnostics, null, 0), !r || r.from == n.from && r.to == n.to) ? !1 : (e.dispatch({
 			selection: {
 				anchor: r.from,
 				head: r.to
 			},
 			scrollIntoView: !0
 		}), z(e, r.from, 1, {
-			tooltip: $s,
+			tooltip: ec,
 			until: (e) => e.docChanged || e.newSelection.main.head < r.from || e.newSelection.main.head > r.to
 		}), !0);
 	}
-}], Vs = /*@__PURE__*/ r.define({ combine(e) {
+}], Hs = /*@__PURE__*/ r.define({ combine(e) {
 	return {
 		sources: e.map((e) => e.source).filter((e) => e != null),
 		...m(e.map((e) => e.config), {
@@ -10260,39 +10281,38 @@ var Rs = (e) => {
 			hideOn: () => null
 		}, {
 			delay: Math.max,
-			markerFilter: Hs,
-			tooltipFilter: Hs,
+			markerFilter: Us,
+			tooltipFilter: Us,
 			needsRefresh: (e, t) => e ? t ? (n) => e(n) || t(n) : e : t,
 			hideOn: (e, t) => e ? t ? (n, r, i) => e(n, r, i) || t(n, r, i) : e : t,
 			autoPanel: (e, t) => e || t
 		})
 	};
 } });
-function Hs(e, t) {
+function Us(e, t) {
 	return e ? t ? (n, r) => t(e(n, r), r) : e : t;
 }
-function Us(e) {
+function Ws(e) {
 	let t = [];
-	if (e) actions: for (let { name: n } of e) {
+	if (e) e: for (let { name: n } of e) {
 		for (let e = 0; e < n.length; e++) {
 			let r = n[e];
 			if (/[a-zA-Z]/.test(r) && !t.some((e) => e.toLowerCase() == r.toLowerCase())) {
 				t.push(r);
-				continue actions;
+				continue e;
 			}
 		}
 		t.push("");
 	}
 	return t;
 }
-function Ws(e, t, n) {
-	let r = n ? Us(t.actions) : [];
+function Gs(e, t, n) {
+	let r = n ? Ws(t.actions) : [];
 	return k("li", { class: "cm-diagnostic cm-diagnostic-" + t.severity }, k("span", { class: "cm-diagnosticText" }, t.renderMessage ? t.renderMessage(e) : t.message), t.actions?.map((n, i) => {
-		let a = !1, o = (r) => {
-			if (r.preventDefault(), a) return;
-			a = !0;
-			let i = Os(e.state.field(Ps).diagnostics, t);
-			i && n.apply(e, i.from, i.to);
+		let a = 0, o = (r) => {
+			if (r.preventDefault(), a > Date.now() - 100) return;
+			let i = ks(e.state.field(Fs).diagnostics, t);
+			i && n.apply(e, i.from, i.to), a = Date.now();
 		}, { name: s } = n, c = r[i] ? s.indexOf(r[i]) : -1, l = c < 0 ? s : [
 			s.slice(0, c),
 			k("u", s.slice(c, c + 1)),
@@ -10307,7 +10327,7 @@ function Ws(e, t, n) {
 		}, l);
 	}), t.source && k("div", { class: "cm-diagnosticSource" }, t.source));
 }
-var Gs = class extends F {
+var Ks = class extends F {
 	constructor(e) {
 		super(), this.sev = e;
 	}
@@ -10317,25 +10337,25 @@ var Gs = class extends F {
 	toDOM() {
 		return k("span", { class: "cm-lintPoint cm-lintPoint-" + this.sev });
 	}
-}, Ks = class {
+}, qs = class {
 	constructor(e, t) {
-		this.diagnostic = t, this.id = "item_" + Math.floor(Math.random() * 4294967295).toString(16), this.dom = Ws(e, t, !0), this.dom.id = this.id, this.dom.setAttribute("role", "option");
+		this.diagnostic = t, this.id = "item_" + Math.floor(Math.random() * 0xffffffff).toString(16), this.dom = Gs(e, t, !0), this.dom.id = this.id, this.dom.setAttribute("role", "option");
 	}
-}, qs = class e {
+}, Js = class e {
 	constructor(e) {
 		this.view = e, this.items = [];
 		let t = (t) => {
 			if (!(t.ctrlKey || t.altKey || t.metaKey)) {
-				if (t.keyCode == 27) zs(this.view), this.view.focus();
+				if (t.keyCode == 27) Bs(this.view), this.view.focus();
 				else if (t.keyCode == 38 || t.keyCode == 33) this.moveSelection((this.selectedIndex - 1 + this.items.length) % this.items.length);
 				else if (t.keyCode == 40 || t.keyCode == 34) this.moveSelection((this.selectedIndex + 1) % this.items.length);
 				else if (t.keyCode == 36) this.moveSelection(0);
 				else if (t.keyCode == 35) this.moveSelection(this.items.length - 1);
 				else if (t.keyCode == 13) this.view.focus();
 				else if (t.keyCode >= 65 && t.keyCode <= 90 && this.selectedIndex >= 0) {
-					let { diagnostic: n } = this.items[this.selectedIndex], r = Us(n.actions);
+					let { diagnostic: n } = this.items[this.selectedIndex], r = Ws(n.actions);
 					for (let i = 0; i < r.length; i++) if (r[i].toUpperCase().charCodeAt(0) == t.keyCode) {
-						let t = Os(this.view.state.field(Ps).diagnostics, n);
+						let t = ks(this.view.state.field(Fs).diagnostics, n);
 						t && n.actions[i].apply(e, t.from, t.to);
 					}
 				} else return;
@@ -10354,17 +10374,17 @@ var Gs = class extends F {
 			type: "button",
 			name: "close",
 			"aria-label": this.view.state.phrase("close"),
-			onclick: () => zs(this.view)
+			onclick: () => Bs(this.view)
 		}, "×")), this.update();
 	}
 	get selectedIndex() {
-		let e = this.view.state.field(Ps).selected;
+		let e = this.view.state.field(Fs).selected;
 		if (!e) return -1;
 		for (let t = 0; t < this.items.length; t++) if (this.items[t].diagnostic == e.diagnostic) return t;
 		return -1;
 	}
 	update() {
-		let { diagnostics: e, selected: t } = this.view.state.field(Ps), n = 0, r = !1, i = null, a = /* @__PURE__ */ new Set();
+		let { diagnostics: e, selected: t } = this.view.state.field(Fs), n = 0, r = !1, i = null, a = /* @__PURE__ */ new Set();
 		for (e.between(0, this.view.state.doc.length, (e, o, { spec: s }) => {
 			for (let e of s.diagnostics) {
 				if (a.has(e)) continue;
@@ -10374,10 +10394,10 @@ var Gs = class extends F {
 					o = t;
 					break;
 				}
-				o < 0 ? (s = new Ks(this.view, e), this.items.splice(n, 0, s), r = !0) : (s = this.items[o], o > n && (this.items.splice(n, o - n), r = !0)), t && s.diagnostic == t.diagnostic ? s.dom.hasAttribute("aria-selected") || (s.dom.setAttribute("aria-selected", "true"), i = s) : s.dom.hasAttribute("aria-selected") && s.dom.removeAttribute("aria-selected"), n++;
+				o < 0 ? (s = new qs(this.view, e), this.items.splice(n, 0, s), r = !0) : (s = this.items[o], o > n && (this.items.splice(n, o - n), r = !0)), t && s.diagnostic == t.diagnostic ? s.dom.hasAttribute("aria-selected") || (s.dom.setAttribute("aria-selected", "true"), i = s) : s.dom.hasAttribute("aria-selected") && s.dom.removeAttribute("aria-selected"), n++;
 			}
 		}); n < this.items.length && !(this.items.length == 1 && this.items[0].diagnostic.from < 0);) r = !0, this.items.pop();
-		this.items.length == 0 && (this.items.push(new Ks(this.view, {
+		this.items.length == 0 && (this.items.push(new qs(this.view, {
 			from: -1,
 			to: -1,
 			severity: "info",
@@ -10408,27 +10428,27 @@ var Gs = class extends F {
 	}
 	moveSelection(e) {
 		if (this.selectedIndex < 0) return;
-		let t = Os(this.view.state.field(Ps).diagnostics, this.items[e].diagnostic);
+		let t = ks(this.view.state.field(Fs).diagnostics, this.items[e].diagnostic);
 		t && this.view.dispatch({
 			selection: {
 				anchor: t.from,
 				head: t.to
 			},
 			scrollIntoView: !0,
-			effects: Ns.of(t)
+			effects: Ps.of(t)
 		});
 	}
 	static open(t) {
 		return new e(t);
 	}
 };
-function Js(e, t = "viewBox=\"0 0 40 40\"") {
+function Ys(e, t = "viewBox=\"0 0 40 40\"") {
 	return `url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" ${t}>${encodeURIComponent(e)}</svg>')`;
 }
-function Ys(e) {
-	return Js(`<path d="m0 2.5 l2 -1.5 l1 0 l2 1.5 l1 0" stroke="${e}" fill="none" stroke-width=".7"/>`, "width=\"6\" height=\"3\"");
+function Xs(e) {
+	return Ys(`<path d="m0 2.5 l2 -1.5 l1 0 l2 1.5 l1 0" stroke="${e}" fill="none" stroke-width=".7"/>`, "width=\"6\" height=\"3\"");
 }
-var Xs = /*@__PURE__*/ D.baseTheme({
+var Zs = /*@__PURE__*/ D.baseTheme({
 	".cm-diagnostic": {
 		padding: "3px 6px 3px 8px",
 		marginLeft: "-1px",
@@ -10458,10 +10478,10 @@ var Xs = /*@__PURE__*/ D.baseTheme({
 		backgroundRepeat: "repeat-x",
 		paddingBottom: "0.7px"
 	},
-	".cm-lintRange-error": { backgroundImage: /*@__PURE__*/ Ys("#f11") },
-	".cm-lintRange-warning": { backgroundImage: /*@__PURE__*/ Ys("orange") },
-	".cm-lintRange-info": { backgroundImage: /*@__PURE__*/ Ys("#999") },
-	".cm-lintRange-hint": { backgroundImage: /*@__PURE__*/ Ys("#66d") },
+	".cm-lintRange-error": { backgroundImage: /*@__PURE__*/ Xs("#f11") },
+	".cm-lintRange-warning": { backgroundImage: /*@__PURE__*/ Xs("orange") },
+	".cm-lintRange-info": { backgroundImage: /*@__PURE__*/ Xs("#999") },
+	".cm-lintRange-hint": { backgroundImage: /*@__PURE__*/ Xs("#66d") },
 	".cm-lintRange-active": { backgroundColor: "#ffdd9980" },
 	".cm-tooltip-lint": {
 		padding: 0,
@@ -10515,26 +10535,26 @@ var Xs = /*@__PURE__*/ D.baseTheme({
 	"&dark .cm-lintRange-active": { backgroundColor: "#86714a80" },
 	"&dark .cm-panel.cm-panel-lint ul": { "& [aria-selected]": { backgroundColor: "#2e343e" } }
 });
-function Zs(e) {
+function Qs(e) {
 	return e == "error" ? 4 : e == "warning" ? 3 : e == "info" ? 2 : 1;
 }
-function Qs(e) {
+function $s(e) {
 	let t = "hint", n = 1;
 	for (let r of e) {
-		let e = Zs(r.severity);
+		let e = Qs(r.severity);
 		e > n && (n = e, t = r.severity);
 	}
 	return t;
 }
-var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
-	Ps,
-	/*@__PURE__*/ D.decorations.compute([Ps], (e) => {
-		let { selected: t, panel: n } = e.field(Ps);
-		return !t || !n || t.from == t.to ? N.none : N.set([Fs.range(t.from, t.to)]);
+var ec = /*@__PURE__*/ ke(Ls, { hideOn: As }), tc = [
+	Fs,
+	/*@__PURE__*/ D.decorations.compute([Fs], (e) => {
+		let { selected: t, panel: n } = e.field(Fs);
+		return !t || !n || t.from == t.to ? N.none : N.set([Is.range(t.from, t.to)]);
 	}),
-	$s,
-	Xs
-], tc = [
+	ec,
+	Zs
+], nc = [
 	ye(),
 	B(),
 	he(),
@@ -10559,19 +10579,19 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 		...Rn,
 		...Pe,
 		...He,
-		...Bs
+		...Vs
 	])
-], nc = "#e5c07b", rc = "#e06c75", ic = "#56b6c2", ac = "#ffffff", oc = "#abb2bf", sc = "#7d8799", cc = "#61afef", lc = "#98c379", uc = "#d19a66", dc = "#c678dd", fc = "#21252b", pc = "#2c313a", mc = "#282c34", hc = "#353a42", gc = "#3E4451", _c = "#528bff", vc = /*@__PURE__*/ D.theme({
+], rc = "#e5c07b", ic = "#e06c75", ac = "#56b6c2", oc = "#ffffff", sc = "#abb2bf", cc = "#7d8799", lc = "#61afef", uc = "#98c379", dc = "#d19a66", fc = "#c678dd", pc = "#21252b", mc = "#2c313a", hc = "#282c34", gc = "#353a42", _c = "#3E4451", vc = "#528bff", yc = /*@__PURE__*/ D.theme({
 	"&": {
-		color: oc,
-		backgroundColor: mc
+		color: sc,
+		backgroundColor: hc
 	},
-	".cm-content": { caretColor: _c },
-	".cm-cursor, .cm-dropCursor": { borderLeftColor: _c },
-	"&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": { backgroundColor: gc },
+	".cm-content": { caretColor: vc },
+	".cm-cursor, .cm-dropCursor": { borderLeftColor: vc },
+	"&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": { backgroundColor: _c },
 	".cm-panels": {
-		backgroundColor: fc,
-		color: oc
+		backgroundColor: pc,
+		color: sc
 	},
 	".cm-panels.cm-panels-top": { borderBottom: "2px solid black" },
 	".cm-panels.cm-panels-bottom": { borderTop: "2px solid black" },
@@ -10584,11 +10604,11 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 	".cm-selectionMatch": { backgroundColor: "#aafe661a" },
 	"&.cm-focused .cm-matchingBracket, &.cm-focused .cm-nonmatchingBracket": { backgroundColor: "#bad0f847" },
 	".cm-gutters": {
-		backgroundColor: mc,
-		color: sc,
+		backgroundColor: hc,
+		color: cc,
 		border: "none"
 	},
-	".cm-activeLineGutter": { backgroundColor: pc },
+	".cm-activeLineGutter": { backgroundColor: mc },
 	".cm-foldPlaceholder": {
 		backgroundColor: "transparent",
 		border: "none",
@@ -10596,24 +10616,24 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 	},
 	".cm-tooltip": {
 		border: "none",
-		backgroundColor: hc
+		backgroundColor: gc
 	},
 	".cm-tooltip .cm-tooltip-arrow:before": {
 		borderTopColor: "transparent",
 		borderBottomColor: "transparent"
 	},
 	".cm-tooltip .cm-tooltip-arrow:after": {
-		borderTopColor: hc,
-		borderBottomColor: hc
+		borderTopColor: gc,
+		borderBottomColor: gc
 	},
 	".cm-tooltip-autocomplete": { "& > ul > li[aria-selected]": {
-		backgroundColor: pc,
-		color: oc
+		backgroundColor: mc,
+		color: sc
 	} }
-}, { dark: !0 }), yc = /*@__PURE__*/ ue.define([
+}, { dark: !0 }), bc = /*@__PURE__*/ ue.define([
 	{
 		tag: j.keyword,
-		color: dc
+		color: fc
 	},
 	{
 		tag: [
@@ -10623,11 +10643,11 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 			j.propertyName,
 			j.macroName
 		],
-		color: rc
+		color: ic
 	},
 	{
 		tag: [/*@__PURE__*/ j.function(j.variableName), j.labelName],
-		color: cc
+		color: lc
 	},
 	{
 		tag: [
@@ -10635,11 +10655,11 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 			/*@__PURE__*/ j.constant(j.name),
 			/*@__PURE__*/ j.standard(j.name)
 		],
-		color: uc
+		color: dc
 	},
 	{
 		tag: [/*@__PURE__*/ j.definition(j.name), j.separator],
-		color: oc
+		color: sc
 	},
 	{
 		tag: [
@@ -10652,7 +10672,7 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 			j.self,
 			j.namespace
 		],
-		color: nc
+		color: rc
 	},
 	{
 		tag: [
@@ -10664,11 +10684,11 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 			j.link,
 			/*@__PURE__*/ j.special(j.string)
 		],
-		color: ic
+		color: ac
 	},
 	{
 		tag: [j.meta, j.comment],
-		color: sc
+		color: cc
 	},
 	{
 		tag: j.strong,
@@ -10684,13 +10704,13 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 	},
 	{
 		tag: j.link,
-		color: sc,
+		color: cc,
 		textDecoration: "underline"
 	},
 	{
 		tag: j.heading,
 		fontWeight: "bold",
-		color: rc
+		color: ic
 	},
 	{
 		tag: [
@@ -10698,7 +10718,7 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 			j.bool,
 			/*@__PURE__*/ j.special(j.variableName)
 		],
-		color: uc
+		color: dc
 	},
 	{
 		tag: [
@@ -10706,80 +10726,80 @@ var $s = /*@__PURE__*/ ke(Is, { hideOn: ks }), ec = [
 			j.string,
 			j.inserted
 		],
-		color: lc
+		color: uc
 	},
 	{
 		tag: j.invalid,
-		color: ac
+		color: oc
 	}
-]), bc = [vc, /*@__PURE__*/ h(yc)];
+]), xc = [yc, /*@__PURE__*/ h(bc)];
 // src/util.ts
-function xc(e) {
+function Sc(e) {
 	let t = [
-		1116352408,
-		1899447441,
-		3049323471,
-		3921009573,
+		0x428a2f98,
+		0x71374491,
+		0xb5c0fbcf,
+		0xe9b5dba5,
 		961987163,
-		1508970993,
-		2453635748,
-		2870763221,
-		3624381080,
+		0x59f111f1,
+		0x923f82a4,
+		0xab1c5ed5,
+		0xd807aa98,
 		310598401,
 		607225278,
-		1426881987,
-		1925078388,
-		2162078206,
-		2614888103,
-		3248222580,
-		3835390401,
-		4022224774,
-		264347078,
+		0x550c7dc3,
+		0x72be5d74,
+		0x80deb1fe,
+		0x9bdc06a7,
+		0xc19bf174,
+		0xe49b69c1,
+		0xefbe4786,
+		0xfc19dc6,
 		604807628,
 		770255983,
-		1249150122,
-		1555081692,
-		1996064986,
-		2554220882,
-		2821834349,
-		2952996808,
-		3210313671,
-		3336571891,
-		3584528711,
-		113926993,
+		0x4a7484aa,
+		0x5cb0a9dc,
+		0x76f988da,
+		0x983e5152,
+		0xa831c66d,
+		0xb00327c8,
+		0xbf597fc7,
+		0xc6e00bf3,
+		0xd5a79147,
+		0x6ca6351,
 		338241895,
 		666307205,
 		773529912,
-		1294757372,
-		1396182291,
-		1695183700,
-		1986661051,
-		2177026350,
-		2456956037,
-		2730485921,
-		2820302411,
-		3259730800,
-		3345764771,
-		3516065817,
-		3600352804,
-		4094571909,
+		0x4d2c6dfc,
+		0x53380d13,
+		0x650a7354,
+		0x766a0abb,
+		0x81c2c92e,
+		0x92722c85,
+		0xa2bfe8a1,
+		0xa81a664b,
+		0xc24b8b70,
+		0xc76c51a3,
+		0xd192e819,
+		0xd6990624,
+		0xf40e3585,
 		275423344,
 		430227734,
 		506948616,
 		659060556,
 		883997877,
 		958139571,
-		1322822218,
-		1537002063,
-		1747873779,
-		1955562222,
-		2024104815,
-		2227730452,
-		2361852424,
-		2428436474,
-		2756734187,
-		3204031479,
-		3329325298
+		0x4ed8aa4a,
+		0x5b9cca4f,
+		0x682e6ff3,
+		0x748f82ee,
+		0x78a5636f,
+		0x84c87814,
+		0x8cc70208,
+		0x90befffa,
+		0xa4506ceb,
+		0xbef9a3f7,
+		0xc67178f2
 	], n = [];
 	for (let t = 0; t < e.length; t++) {
 		let r = e.charCodeAt(t);
@@ -10788,7 +10808,7 @@ function xc(e) {
 	let r = n.length * 8;
 	for (n.push(128); n.length % 64 != 56;) n.push(0);
 	for (let e = 56; e >= 0; e -= 8) n.push(r / 2 ** e & 255);
-	let i = 1779033703, a = 3144134277, o = 1013904242, s = 2773480762, c = 1359893119, l = 2600822924, u = 528734635, d = 1541459225;
+	let i = 0x6a09e667, a = 0xbb67ae85, o = 0x3c6ef372, s = 0xa54ff53a, c = 0x510e527f, l = 0x9b05688c, u = 528734635, d = 0x5be0cd19;
 	for (let e = 0; e < n.length; e += 64) {
 		let r = Array(64);
 		for (let t = 0; t < 16; t++) r[t] = n[e + t * 4] << 24 | n[e + t * 4 + 1] << 16 | n[e + t * 4 + 2] << 8 | n[e + t * 4 + 3];
@@ -10814,53 +10834,53 @@ function xc(e) {
 		d
 	].map((e) => ("00000000" + (e >>> 0).toString(16)).slice(-8)).join("");
 }
-function Sc(e) {
-	return xc(e).slice(0, 8);
+function Cc(e) {
+	return Sc(e).slice(0, 8);
 }
 // src/prefs.ts
-var Cc = "veditor_vim_mode";
-function wc(e) {
-	return localStorage.getItem(Cc) === "true";
+var wc = "veditor_vim_mode";
+function Tc(e) {
+	return localStorage.getItem(wc) === "true";
 }
-function Tc(e, t) {
-	localStorage.setItem(Cc, String(t));
-}
-function Ec(e) {
-	return `${e}_line_wrap`;
+function Ec(e, t) {
+	localStorage.setItem(wc, String(t));
 }
 function Dc(e) {
-	return localStorage.getItem(Ec(e)) !== "false";
+	return `${e}_line_wrap`;
 }
-function Oc(e, t) {
-	localStorage.setItem(Ec(e), String(t));
+function Oc(e) {
+	return localStorage.getItem(Dc(e)) !== "false";
 }
-var kc = "veditor_autosave_ms";
-function Ac() {
-	let e = localStorage.getItem(kc);
+function kc(e, t) {
+	localStorage.setItem(Dc(e), String(t));
+}
+var Ac = "veditor_autosave_ms";
+function jc() {
+	let e = localStorage.getItem(Ac);
 	return e === null ? 5e3 : parseInt(e, 10) || 0;
 }
-function jc(e) {
+function Mc(e) {
 	return `${e}_list`;
 }
-function Mc(e) {
-	return localStorage.getItem(jc(e)) === "true";
+function Nc(e) {
+	return localStorage.getItem(Mc(e)) === "true";
 }
-function Nc(e, t) {
-	localStorage.setItem(jc(e), String(t));
+function Pc(e, t) {
+	localStorage.setItem(Mc(e), String(t));
 }
 // src/links.ts
-var Pc = /\[[^\]\n]*\]\((https?:\/\/[^\s)]+)\)|https?:\/\/[^\s)\]>]+/g, Fc = /[.,;:!?'"]+$/;
-function Ic(e) {
+var Fc = /\[[^\]\n]*\]\((https?:\/\/[^\s)]+)\)|https?:\/\/[^\s)\]>]+/g, Ic = /[.,;:!?'"]+$/;
+function Lc(e) {
 	let t = [];
-	Pc.lastIndex = 0;
+	Fc.lastIndex = 0;
 	let n;
-	for (; (n = Pc.exec(e)) !== null;) if (n[1]) t.push({
+	for (; (n = Fc.exec(e)) !== null;) if (n[1]) t.push({
 		from: n.index,
 		to: n.index + n[0].length,
 		url: n[1]
 	});
 	else {
-		let e = n[0].replace(Fc, "");
+		let e = n[0].replace(Ic, "");
 		t.push({
 			from: n.index,
 			to: n.index + e.length,
@@ -10869,51 +10889,51 @@ function Ic(e) {
 	}
 	return t;
 }
-function Lc(e, t, n) {
-	let r = Ic(e);
+function Rc(e, t, n) {
+	let r = Lc(e);
 	for (let e of r) if (t >= e.from && t < e.to || !n && e.from >= t) return e.url;
 	return n || r.length === 0 ? null : r[0].url;
 }
 // src/url-decorator.ts
-var Rc = N.mark({
+var zc = N.mark({
 	class: "veditor-url",
 	title: "Ctrl+Click to open"
 });
-function zc(e) {
+function Bc(e) {
 	let t = [];
 	for (let n = 1; n <= e.state.doc.lines; n++) {
 		let r = e.state.doc.line(n);
-		for (let e of Ic(r.text)) t.push(Rc.range(r.from + e.from, r.from + e.to));
+		for (let e of Lc(r.text)) t.push(zc.range(r.from + e.from, r.from + e.to));
 	}
 	return console.log("[url-decorator] Found", t.length, "URLs"), N.set(t, !0);
 }
-var Bc = t.fromClass(class {
+var Vc = t.fromClass(class {
 	decorations;
 	constructor(e) {
-		console.log("[url-decorator] Plugin instantiated"), this.decorations = zc(e);
+		console.log("[url-decorator] Plugin instantiated"), this.decorations = Bc(e);
 	}
 	update(e) {
-		e.docChanged && (this.decorations = zc(e.view));
+		e.docChanged && (this.decorations = Bc(e.view));
 	}
-}, { decorations: (e) => e.decorations }), Vc = /* @__PURE__ */ new Map(), Hc = null;
+}, { decorations: (e) => e.decorations }), Z = /* @__PURE__ */ new Map(), Hc = null;
 function Uc() {
 	return Hc;
 }
 function Wc(e) {
-	return Vc.get(e);
+	return Z.get(e);
 }
 function Gc() {
-	return Hc === null ? void 0 : Vc.get(Hc);
+	return Hc === null ? void 0 : Z.get(Hc);
 }
 function Kc() {
-	return [...Vc.entries()].map(([e, t]) => ({
+	return [...Z.entries()].map(([e, t]) => ({
 		id: e,
 		label: t.label,
 		active: e === Hc
 	}));
 }
 function qc(e, t, n, r, i, a) {
-	let o = Vc.get(e);
+	let o = Z.get(e);
 	if (o) return o.view !== n && o.view.destroy(), o.view = n, o.savedContent = r, o.label = t, o.callbacks = i, o.compartments = a, o.dirtyNotified = !1, o;
 	let s = {
 		id: e,
@@ -10923,20 +10943,20 @@ function qc(e, t, n, r, i, a) {
 		callbacks: i,
 		compartments: a
 	};
-	return Vc.set(e, s), s;
+	return Z.set(e, s), s;
 }
 function Jc(e) {
 	Hc = e;
 }
 function Yc(e) {
-	let t = Vc.get(e);
-	if (t && t.view.destroy(), Vc.delete(e), Hc === e) {
-		let e = [...Vc.keys()];
+	let t = Z.get(e);
+	if (t && t.view.destroy(), Z.delete(e), Hc === e) {
+		let e = [...Z.keys()];
 		Hc = e.length > 0 ? e[0] : null;
 	}
 }
 function Xc(e) {
-	let t = [...Vc.keys()];
+	let t = [...Z.keys()];
 	return Hc === null || t.length < 2 ? null : t[(t.indexOf(Hc) + e + t.length) % t.length];
 }
 function Zc() {
@@ -10946,24 +10966,24 @@ function Qc() {
 	return Xc(-1);
 }
 function $c() {
-	return Vc.size;
+	return Z.size;
 }
 function el(e) {
-	let t = [...Vc.keys()];
+	let t = [...Z.keys()];
 	return e < 1 || e > t.length ? null : t[e - 1];
 }
 function tl(e) {
 	if (Hc === null) return;
-	let t = Vc.get(Hc);
+	let t = Z.get(Hc);
 	t && t.view.dom.parentNode === e && e.removeChild(t.view.dom);
 }
 function nl(e, t) {
-	let n = Vc.get(e);
+	let n = Z.get(e);
 	n && (t.appendChild(n.view.dom), n.view.requestMeasure(), n.view.focus());
 }
 function rl() {
-	for (let e of Vc.values()) e.view.destroy();
-	Vc = /* @__PURE__ */ new Map(), Hc = null;
+	for (let e of Z.values()) e.view.destroy();
+	Z = /* @__PURE__ */ new Map(), Hc = null;
 }
 // src/doc-picker.ts
 function il(e, t) {
@@ -11017,56 +11037,56 @@ function il(e, t) {
 	});
 }
 // src/veditor.ts
-var al = "0.47.0", ol = D.domEventHandlers({ click(e, t) {
+var al = "0.48.0", ol = D.domEventHandlers({ click(e, t) {
 	if (!e.ctrlKey) return !1;
 	let n = t.posAtCoords({
 		x: e.clientX,
 		y: e.clientY
 	});
 	if (n == null) return !1;
-	let r = t.state.doc.lineAt(n), i = n - r.from, a = Lc(r.text, i, !0);
-	return a ? (window.open(a, Sc(a)), e.preventDefault(), !0) : !1;
-} }), Z = null, Q = "veditor", sl = null, cl = null, ll = null, ul = null, dl = !1, fl;
-function $() {
+	let r = t.state.doc.lineAt(n), i = n - r.from, a = Rc(r.text, i, !0);
+	return a ? (window.open(a, Cc(a)), e.preventDefault(), !0) : !1;
+} }), Q = null, $ = "veditor", sl = null, cl = null, ll = null, ul = null, dl = !1, fl;
+function pl() {
 	return Gc()?.view ?? null;
 }
-function pl() {
+function ml() {
 	return Gc()?.savedContent ?? "";
 }
-function ml() {
+function hl() {
 	return Gc()?.callbacks ?? null;
 }
-function hl() {
+function gl() {
 	return Gc()?.compartments ?? null;
 }
-async function gl() {
+async function _l() {
 	let e = Gc();
-	return e ? _l(e) : !1;
+	return e ? vl(e) : !1;
 }
-async function _l(e) {
+async function vl(e) {
 	let t = e.view.state.doc.toString();
-	return await e.callbacks.onSave() !== !1 && (e.savedContent = t, e.view.state.doc.toString() === t && (e.dirtyNotified = !1), vl(), !0);
+	return await e.callbacks.onSave() !== !1 && (e.savedContent = t, e.view.state.doc.toString() === t && (e.dirtyNotified = !1), yl(), !0);
 }
-function vl() {
-	if (!Z) return;
-	let e = Bl(pl());
-	Z.classList.toggle("veditor-dirty", e);
+function yl() {
+	if (!Q) return;
+	let e = Vl(ml());
+	Q.classList.toggle("veditor-dirty", e);
 }
-async function yl(e) {
-	if (!Z || Uc() === e) return;
+async function bl(e) {
+	if (!Q || Uc() === e) return;
 	ul !== null && (clearTimeout(ul), ul = null);
 	let t = Gc();
 	if (t) {
-		if (t.view.state.doc.toString() !== t.savedContent && !await _l(t)) return;
-		tl(Z);
+		if (t.view.state.doc.toString() !== t.savedContent && !await vl(t)) return;
+		tl(Q);
 	}
-	Jc(e), nl(e, Z), vl();
+	Jc(e), nl(e, Q), yl();
 	let n = Gc();
 	n?.callbacks.onBufferSwitch && n.callbacks.onBufferSwitch(e, n.label);
 }
-async function bl() {
-	let e = ml();
-	if (!Z || !e?.onListDocuments) return;
+async function xl() {
+	let e = hl();
+	if (!Q || !e?.onListDocuments) return;
 	let t = await e.onListDocuments(), n = Kc(), r = Uc(), i = new Set(n.map((e) => e.id)), a = await il([...n.map((e, t) => ({
 		id: e.id,
 		label: e.label,
@@ -11077,72 +11097,72 @@ async function bl() {
 		label: e.label,
 		active: !1,
 		bufferIndex: void 0
-	}))], Z);
+	}))], Q);
 	if (a === null) {
-		$()?.focus();
+		pl()?.focus();
 		return;
 	}
 	if (i.has(a)) {
-		await yl(a);
+		await bl(a);
 		return;
 	}
 	if (!e.onLoadDocument) return;
-	let { content: o, label: s, callbacks: c } = await e.onLoadDocument(a), { view: l, compartments: u } = Nl(o, c);
-	qc(a, s, l, o, c, u), await yl(a);
-}
-function xl(e) {
-	Z && (Z.classList.remove("veditor-vim-normal", "veditor-vim-insert"), e === "insert" || e === "replace" ? Z.classList.add("veditor-vim-insert") : Z.classList.add("veditor-vim-normal"));
+	let { content: o, label: s, callbacks: c } = await e.onLoadDocument(a), { view: l, compartments: u } = Pl(o, c);
+	qc(a, s, l, o, c, u), await bl(a);
 }
 function Sl(e) {
+	Q && (Q.classList.remove("veditor-vim-normal", "veditor-vim-insert"), e === "insert" || e === "replace" ? Q.classList.add("veditor-vim-insert") : Q.classList.add("veditor-vim-normal"));
+}
+function Cl(e) {
 	let t = Gc();
 	if (t?.vimModeListenerAttached) return;
 	let n = ha(e);
 	n && (n.on("vim-mode-change", (e) => {
-		xl(e.mode);
+		Sl(e.mode);
 	}), t && (t.vimModeListenerAttached = !0));
 }
-function Cl(e, t) {
+function wl(e, t) {
 	return Ee.of([
 		{
 			key: "Escape",
 			run: () => {
-				let t = ml();
-				return t && El(!1, e, t), !0;
+				let t = hl();
+				return t && Dl(!1, e, t), !0;
 			}
 		},
 		{
 			key: "Mod-Shift-s",
 			run: () => ((async () => {
-				if (!await gl()) return;
-				let t = ml();
-				t && El(!1, e, t);
+				if (!await _l()) return;
+				let t = hl();
+				t && Dl(!1, e, t);
 			})(), !0)
 		},
 		{
 			key: "Mod-Shift-w",
 			run: () => {
-				let e = $(), n = hl();
+				let e = pl(), n = gl();
 				if (!e || !n) return !1;
-				let r = !Dc(t);
-				return Oc(t, r), e.dispatch({ effects: n.wrap.reconfigure(r ? D.lineWrapping : []) }), !0;
+				let r = !Oc(t);
+				return kc(t, r), e.dispatch({ effects: n.wrap.reconfigure(r ? D.lineWrapping : []) }), !0;
 			}
 		}
 	]);
 }
-function wl(e) {
+function Tl(e) {
 	sl && (sl.textContent = `${e ? "VIM" : "CUA"} · v${al}`, sl.title = e ? "Vim mode active — click to switch to standard editing" : "Standard editing — click to switch to Vim mode");
 }
-function Tl(e, t) {
+function El(e, t) {
 	sl?.remove();
 	let n = document.createElement("button");
-	n.className = "veditor-mode-toggle", n.type = "button", n.addEventListener("click", () => Kl()), e.appendChild(n), sl = n, wl(t);
-}
-function El(e, t, n) {
-	e ? n.onQuit() : Bl(pl()) || n.isAppDirty?.() ? (ul !== null && (clearTimeout(ul), ul = null), Dl(t, () => n.onQuit(), async () => {
-		await gl() && n.onQuit();
-	})) : n.onQuit();
+	n.className = "veditor-mode-toggle", n.type = "button", n.addEventListener("click", () => ql()), e.appendChild(n), sl = n, Tl(t);
 }
 function Dl(e, t, n) {
+	e ? n.onQuit() : Vl(ml()) || n.isAppDirty?.() ? (ul !== null && (clearTimeout(ul), ul = null), Ol(t, () => n.onQuit(), async () => {
+		await _l() && n.onQuit();
+	})) : n.onQuit();
+}
+function Ol(e, t, n) {
 	e.querySelector(".veditor-confirm-bar")?.remove();
 	let r = (e, t) => e.slice(0, t) + `<u>${e[t]}</u>` + e.slice(t + 1), i = document.createElement("div");
 	i.className = "veditor-confirm-bar", i.innerHTML = `
@@ -11164,43 +11184,43 @@ function Dl(e, t, n) {
 		a();
 	});
 }
-var Ol = null;
-function kl() {
-	Ol?.remove(), Ol = null;
+var kl = null;
+function Al() {
+	kl?.remove(), kl = null;
 }
-function Al(e, t, n) {
-	kl();
+function jl(e, t, n) {
+	Al();
 	let r = document.createElement("div");
 	r.className = "veditor-context-menu";
 	let i = (e, t, n) => {
 		let i = document.createElement("button");
 		i.type = "button", i.className = `veditor-context-menu-item ${t}`, i.textContent = e, i.addEventListener("click", () => {
-			kl(), n();
+			Al(), n();
 		}), r.appendChild(i);
 	};
 	i("Save & Close", "veditor-cm-save", async () => {
-		await gl() && ml()?.onQuit();
+		await _l() && hl()?.onQuit();
 	}), i("Save", "veditor-cm-save", () => {
-		gl();
+		_l();
 	}), i("Close", "veditor-cm-close", () => {
-		let e = ml();
-		e && El(!1, n, e);
-	}), i("Cancel", "veditor-cm-cancel", () => {}), document.body.appendChild(r), Ol = r;
+		let e = hl();
+		e && Dl(!1, n, e);
+	}), i("Cancel", "veditor-cm-cancel", () => {}), document.body.appendChild(r), kl = r;
 	let a = Math.min(Math.max(e, 10), window.innerWidth - 180 - 10), o = Math.min(Math.max(t, 10), window.innerHeight - 178 - 10);
 	r.style.left = `${a}px`, r.style.top = `${o}px`;
 	let s = (e) => {
-		r.contains(e.target) || (kl(), document.removeEventListener("pointerdown", s, !0), document.removeEventListener("keydown", c, !0));
+		r.contains(e.target) || (Al(), document.removeEventListener("pointerdown", s, !0), document.removeEventListener("keydown", c, !0));
 	}, c = (e) => {
-		e.key === "Escape" && (e.stopPropagation(), kl(), document.removeEventListener("pointerdown", s, !0), document.removeEventListener("keydown", c, !0));
+		e.key === "Escape" && (e.stopPropagation(), Al(), document.removeEventListener("pointerdown", s, !0), document.removeEventListener("keydown", c, !0));
 	};
 	setTimeout(() => {
 		document.addEventListener("pointerdown", s, !0), document.addEventListener("keydown", c, !0);
 	}, 0);
 }
-function jl(e) {
+function Ml(e) {
 	return e.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
-function Ml(e) {
+function Nl(e) {
 	document.querySelector("dialog.veditor-help")?.remove();
 	let t = [
 		{
@@ -11226,7 +11246,8 @@ function Ml(e) {
 			entries: [
 				["u", "Quit buffer (same as :q)"],
 				["gx", "Open URL under cursor in new tab"],
-				["jk", "Exit insert mode"]
+				["jk", "Exit insert mode"],
+				["Q{reg} / q", "Record a macro into {reg} / stop recording"]
 			]
 		},
 		{
@@ -11250,14 +11271,14 @@ function Ml(e) {
 		...e
 	], n = "<div class=\"veditor-help-header\">veditor help <span class=\"veditor-help-hint\">j/k scroll · q, Esc, or Enter to close</span></div>";
 	for (let e of t) {
-		n += `<div class="veditor-help-section"><div class="veditor-help-title">${jl(e.title)}</div>`;
-		for (let [t, r] of e.entries) n += `<div class="veditor-help-row"><span class="veditor-help-key">${jl(t)}</span><span class="veditor-help-desc">${jl(r)}</span></div>`;
+		n += `<div class="veditor-help-section"><div class="veditor-help-title">${Ml(e.title)}</div>`;
+		for (let [t, r] of e.entries) n += `<div class="veditor-help-row"><span class="veditor-help-key">${Ml(t)}</span><span class="veditor-help-desc">${Ml(r)}</span></div>`;
 		n += "</div>";
 	}
 	let r = document.createElement("dialog");
 	r.className = "veditor-help", r.innerHTML = n;
 	let i = () => {
-		r.close(), r.remove(), $()?.focus();
+		r.close(), r.remove(), pl()?.focus();
 	};
 	r.addEventListener("cancel", (e) => {
 		e.preventDefault(), i();
@@ -11267,19 +11288,19 @@ function Ml(e) {
 		e.target === r && i();
 	}), document.body.appendChild(r), r.showModal();
 }
-function Nl(e, t) {
-	let n = Q, r = fl?.clickableLinks ?? !0, i = fl?.autoSaveMs ?? 0, a = wc(n), o = Z, s = {
+function Pl(e, t) {
+	let n = $, r = fl?.clickableLinks ?? !0, i = fl?.autoSaveMs ?? 0, a = Tc(n), o = Q, s = {
 		vim: new c(),
 		cua: new c(),
 		wrap: new c(),
 		list: new c()
-	}, l = Cl(o, n), u = [
+	}, l = wl(o, n), u = [
 		s.vim.of(a ? ma() : []),
 		s.cua.of(a ? [] : l),
-		tc,
-		vs({ codeLanguages: Ts }),
-		bc,
-		Bc,
+		nc,
+		vs({ codeLanguages: Es }),
+		xc,
+		Vc,
 		Ee.of([
 			{
 				key: "Tab",
@@ -11291,18 +11312,18 @@ function Nl(e, t) {
 			},
 			{
 				key: "Mod-s",
-				run: () => (gl(), !0)
+				run: () => (_l(), !0)
 			},
 			{
 				key: "Mod-w",
 				run: () => {
-					let e = ml();
-					return e && Z && El(!1, Z, e), !0;
+					let e = hl();
+					return e && Q && Dl(!1, Q, e), !0;
 				}
 			}
 		]),
-		s.wrap.of(Dc(n) ? D.lineWrapping : []),
-		s.list.of(Mc(n) ? _e() : []),
+		s.wrap.of(Oc(n) ? D.lineWrapping : []),
+		s.list.of(Nc(n) ? _e() : []),
 		D.theme({
 			"&": { height: "100%" },
 			".cm-scroller": { overflow: "auto" },
@@ -11325,10 +11346,10 @@ function Nl(e, t) {
 	];
 	u.push(D.updateListener.of((e) => {
 		if (e.docChanged) {
-			vl();
+			yl();
 			let t = Gc(), n = t && t.view === e.view ? t : void 0, r = !n || e.state.doc.toString() !== n.savedContent;
 			n && (n.callbacks.onChange?.(), r && !n.dirtyNotified ? (n.dirtyNotified = !0, n.callbacks.onDirty?.()) : r || (n.dirtyNotified = !1)), r && i > 0 && e.view.dom.parentNode && !dl && (ul !== null && clearTimeout(ul), ul = setTimeout(() => {
-				gl();
+				_l();
 			}, i));
 		}
 	})), r && u.push(ol), fl?.extensions && u.push(...fl.extensions);
@@ -11336,80 +11357,83 @@ function Nl(e, t) {
 		doc: e,
 		extensions: u
 	}), f = new D({ state: d });
-	return a && Sl(f), {
+	return a && Cl(f), {
 		view: f,
 		compartments: s
 	};
 }
-var Pl = !1;
-function Fl() {
-	Pl || (Pl = !0, q.defineEx("w", "w", () => {
-		gl();
-	}), q.defineEx("q", "q", (e, t) => {
-		let n = ml();
-		n && Z && El(t?.bang ?? !1, Z, n);
-	}), q.defineEx("wq", "wq", async () => {
-		if (!await gl()) return;
-		let e = ml();
-		e && Z && El(!1, Z, e);
-	}), q.defineEx("cua", "cua", () => {
-		wc(Q) && setTimeout(() => Kl(), 0);
-	}), q.defineEx("wrap", "wrap", () => {
-		let e = $(), t = hl();
-		if (!e || !t) return;
-		let n = !Dc(Q);
-		Oc(Q, n), e.dispatch({ effects: t.wrap.reconfigure(n ? D.lineWrapping : []) });
-	}), q.defineEx("list", "list", () => {
-		let e = $(), t = hl();
-		if (!e || !t) return;
-		let n = !Mc(Q);
-		Nc(Q, n), e.dispatch({ effects: t.list.reconfigure(n ? _e() : []) });
-	}), q.defineEx("nolist", "nol", () => {
-		let e = $(), t = hl();
-		e && t && (Nc(Q, !1), e.dispatch({ effects: t.list.reconfigure([]) }));
-	}), q.defineEx("ls", "ls", () => {
-		bl();
-	}), q.defineEx("buffers", "buffers", () => {
-		bl();
-	}), q.defineEx("b", "b", (e, t) => {
-		let n = (t?.argString ?? "").trim();
-		if (!n) return;
-		let r = parseInt(n, 10);
-		if (!isNaN(r)) {
-			let e = el(r);
-			e !== null && yl(e);
-		}
-	}), q.defineEx("bn", "bn", () => {
-		let e = Zc();
-		e && yl(e);
-	}), q.defineEx("bp", "bp", () => {
-		let e = Qc();
-		e && yl(e);
-	}), q.defineEx("bd", "bd", () => {
-		let e = Uc();
-		if (!e || $c() <= 1) return;
-		let t = Zc() || Qc();
-		t && yl(t).then(() => {
-			Yc(e);
-		});
-	}), q.defineEx("help", "h", () => {
-		Ml(fl?.helpSections ?? []);
-	}), q.map("jk", "<Esc>", "insert"), q.setOption("insertModeEscKeysTimeout", 750), q.defineAction("veditor_quit", () => {
-		let e = ml();
-		e && Z && El(!1, Z, e);
-	}), q.mapCommand("u", "action", "veditor_quit", {}, { context: "normal" }), q.defineAction("veditor_gx", () => {
-		let e = $();
-		if (!e) return;
-		let t = e.state.selection.main.head, n = e.state.doc.lineAt(t), r = t - n.from, i = Lc(n.text, r);
-		i && window.open(i, Sc(i));
-	}), q.mapCommand("gx", "action", "veditor_gx", {}, { context: "normal" }));
+var Fl = !1;
+function Il() {
+	if (!Fl) {
+		Fl = !0, q.defineEx("w", "w", () => {
+			_l();
+		}), q.defineEx("q", "q", (e, t) => {
+			let n = hl();
+			n && Q && Dl(t?.bang ?? !1, Q, n);
+		}), q.defineEx("wq", "wq", async () => {
+			if (!await _l()) return;
+			let e = hl();
+			e && Q && Dl(!1, Q, e);
+		}), q.defineEx("cua", "cua", () => {
+			Tc($) && setTimeout(() => ql(), 0);
+		}), q.defineEx("wrap", "wrap", () => {
+			let e = pl(), t = gl();
+			if (!e || !t) return;
+			let n = !Oc($);
+			kc($, n), e.dispatch({ effects: t.wrap.reconfigure(n ? D.lineWrapping : []) });
+		}), q.defineEx("list", "list", () => {
+			let e = pl(), t = gl();
+			if (!e || !t) return;
+			let n = !Nc($);
+			Pc($, n), e.dispatch({ effects: t.list.reconfigure(n ? _e() : []) });
+		}), q.defineEx("nolist", "nol", () => {
+			let e = pl(), t = gl();
+			e && t && (Pc($, !1), e.dispatch({ effects: t.list.reconfigure([]) }));
+		}), q.defineEx("ls", "ls", () => {
+			xl();
+		}), q.defineEx("buffers", "buffers", () => {
+			xl();
+		}), q.defineEx("b", "b", (e, t) => {
+			let n = (t?.argString ?? "").trim();
+			if (!n) return;
+			let r = parseInt(n, 10);
+			if (!isNaN(r)) {
+				let e = el(r);
+				e !== null && bl(e);
+			}
+		}), q.defineEx("bn", "bn", () => {
+			let e = Zc();
+			e && bl(e);
+		}), q.defineEx("bp", "bp", () => {
+			let e = Qc();
+			e && bl(e);
+		}), q.defineEx("bd", "bd", () => {
+			let e = Uc();
+			if (!e || $c() <= 1) return;
+			let t = Zc() || Qc();
+			t && bl(t).then(() => {
+				Yc(e);
+			});
+		}), q.defineEx("help", "h", () => {
+			Nl(fl?.helpSections ?? []);
+		}), q.map("jk", "<Esc>", "insert"), q.setOption("insertModeEscKeysTimeout", 750), q.defineAction("veditor_quit", () => {
+			let e = hl();
+			e && Q && Dl(!1, Q, e);
+		}), q.mapCommand("u", "action", "veditor_quit", {}, { context: "normal" }), q.defineAction("veditor_gx", () => {
+			let e = pl();
+			if (!e) return;
+			let t = e.state.selection.main.head, n = e.state.doc.lineAt(t), r = t - n.from, i = Rc(n.text, r);
+			i && window.open(i, Cc(i));
+		}), q.mapCommand("gx", "action", "veditor_gx", {}, { context: "normal" }), q.defineAction("veditor_nop", () => {});
+		for (let e of ["normal", "visual"]) q.mapCommand("Q<register>", "action", "enterMacroRecordMode", {}, { context: e }), q.mapCommand("q", "action", "veditor_nop", {}, { context: e });
+	}
 }
-function Il(e, t, n, r) {
-	Ul(), Z = e, fl = r, e.classList.add("veditor-dirty-aware"), e.classList.remove("veditor-dirty");
+function Ll(e, t, n, r) {
+	Wl(), Q = e, fl = r, e.classList.add("veditor-dirty-aware"), e.classList.remove("veditor-dirty");
 	let i = r?.storagePrefix ?? "veditor";
-	Q = i;
-	let a = wc(i);
-	if (Fl(), r?.exCommands) for (let [e, t] of Object.entries(r.exCommands)) q.defineEx(e, e, t);
+	$ = i;
+	let a = Tc(i);
+	if (Il(), r?.exCommands) for (let [e, t] of Object.entries(r.exCommands)) q.defineEx(e, e, t);
 	if (r?.normalMappings) for (let [e, t] of Object.entries(r.normalMappings)) {
 		let n = `veditor_${e}`;
 		q.defineAction(n, t), q.mapCommand(e, "action", n, {}, { context: "normal" });
@@ -11423,7 +11447,7 @@ function Il(e, t, n, r) {
 			}, "*");
 		});
 	};
-	let { view: c, compartments: l } = Nl(t, n);
+	let { view: c, compartments: l } = Pl(t, n);
 	e.appendChild(c.dom), rl();
 	let u = r?.initialBufferId ?? "__initial__";
 	qc(u, r?.initialBufferLabel ?? "untitled", c, t, n, l), Jc(u), a && e.classList.add("veditor-vim-normal"), ll = new AbortController();
@@ -11440,8 +11464,8 @@ function Il(e, t, n, r) {
 		});
 	}
 	e.addEventListener("keydown", (t) => {
-		if (t.key !== "p" && t.key !== "P" || !wc(Q) || !e.classList.contains("veditor-vim-normal")) return;
-		let n = $();
+		if (t.key !== "p" && t.key !== "P" || !Tc($) || !e.classList.contains("veditor-vim-normal")) return;
+		let n = pl();
 		if (!n || t.target?.tagName === "INPUT") return;
 		t.preventDefault(), t.stopPropagation();
 		let r = ha(n), i = t.key;
@@ -11456,17 +11480,17 @@ function Il(e, t, n, r) {
 		capture: !0,
 		...d
 	}), e.addEventListener("keydown", (e) => {
-		wc(Q) && (e.ctrlKey || e.metaKey) && e.key === "v" && e.stopPropagation();
+		Tc($) && (e.ctrlKey || e.metaKey) && e.key === "v" && e.stopPropagation();
 	}, {
 		capture: !0,
 		...d
 	}), c.contentDOM.addEventListener("paste", (e) => {
-		if (!wc(Q)) return;
+		if (!Tc($)) return;
 		let t = e.clipboardData?.getData("text/plain");
 		t && o.unnamedRegister.setText(t);
 	}, d), cl = new AbortController(), window.addEventListener("beforeunload", (e) => {
-		Bl(pl()) && (e.preventDefault(), e.returnValue = "");
-	}, { signal: cl.signal }), Tl(e, a);
+		Vl(ml()) && (e.preventDefault(), e.returnValue = "");
+	}, { signal: cl.signal }), El(e, a);
 	let p = d, m = !1, h = 0, g = 0, _ = null;
 	return e.addEventListener("touchstart", (e) => {
 		e.touches.length === 2 ? (_ = [
@@ -11483,13 +11507,13 @@ function Il(e, t, n, r) {
 		let [t, n, r, i] = _;
 		(Math.abs(e.touches[0].clientX - t) > 15 || Math.abs(e.touches[0].clientY - n) > 15 || Math.abs(e.touches[1].clientX - r) > 15 || Math.abs(e.touches[1].clientY - i) > 15) && (m = !1);
 	}, p), e.addEventListener("touchend", (t) => {
-		m && t.touches.length === 0 && (m = !1, Al(h, g, e));
+		m && t.touches.length === 0 && (m = !1, jl(h, g, e));
 	}, p), e.addEventListener("touchcancel", () => {
 		m = !1, _ = null;
 	}, p), c.focus(), c;
 }
-function Ll(e) {
-	let t = $();
+function Rl(e) {
+	let t = pl();
 	if (!t) return;
 	let { from: n, to: r } = t.state.selection.main;
 	t.dispatch({
@@ -11501,8 +11525,8 @@ function Ll(e) {
 		selection: { anchor: n + e.length }
 	});
 }
-function Rl(e) {
-	let t = $();
+function zl(e) {
+	let t = pl();
 	if (!t) return;
 	let n = t.state.doc.lineAt(t.state.selection.main.head), r = n.text.trim() === "", i = r ? e : "\n" + e, a = r ? n.from : n.to;
 	t.dispatch({
@@ -11514,14 +11538,14 @@ function Rl(e) {
 		selection: { anchor: a + i.length }
 	}), t.focus();
 }
-function zl() {
-	let e = $();
+function Bl() {
+	let e = pl();
 	return e ? e.state.doc.toString() : "";
 }
-function Bl(e) {
-	return zl() !== e;
+function Vl(e) {
+	return Bl() !== e;
 }
-function Vl(e, t) {
+function Hl(e, t) {
 	let n = t?.bufferId ? Wc(t.bufferId) : Gc();
 	if (!n) return;
 	let { view: r } = n, i = t?.markSaved ?? !0;
@@ -11533,51 +11557,51 @@ function Vl(e, t) {
 		},
 		selection: { anchor: Math.min(r.state.selection.main.head, e.length) },
 		annotations: ze.addToHistory.of(!i)
-	}), vl();
-}
-function Hl() {
-	$()?.focus();
+	}), yl();
 }
 function Ul() {
-	rl(), sl &&= (sl.remove(), null), Z &&= (Z.classList.remove("veditor-dirty", "veditor-dirty-aware", "veditor-vim-normal", "veditor-vim-insert"), null), cl &&= (cl.abort(), null), ll &&= (ll.abort(), null), ul !== null && (clearTimeout(ul), ul = null), kl(), fl = void 0;
+	pl()?.focus();
 }
 function Wl() {
-	let e = $();
-	e && wc(Q) && e.contentDOM.dispatchEvent(new KeyboardEvent("keydown", {
+	rl(), sl &&= (sl.remove(), null), Q &&= (Q.classList.remove("veditor-dirty", "veditor-dirty-aware", "veditor-vim-normal", "veditor-vim-insert"), null), cl &&= (cl.abort(), null), ll &&= (ll.abort(), null), ul !== null && (clearTimeout(ul), ul = null), Al(), fl = void 0;
+}
+function Gl() {
+	let e = pl();
+	e && Tc($) && e.contentDOM.dispatchEvent(new KeyboardEvent("keydown", {
 		key: "Escape",
 		code: "Escape",
 		bubbles: !0
 	}));
 }
-function Gl(e) {
-	let t = $();
-	if (!t || !wc(Q)) return;
+function Kl(e) {
+	let t = pl();
+	if (!t || !Tc($)) return;
 	let n = ha(t);
 	n && q.handleEx(n, e);
 }
-function Kl() {
-	let e = $(), t = hl();
-	if (!e || !t) return wc(Q);
-	let n = !wc(Q);
-	Tc(Q, n);
-	let r = Z ? Cl(Z, Q) : [];
-	return e.dispatch({ effects: [t.vim.reconfigure(n ? ma() : []), t.cua.reconfigure(n ? [] : r)] }), wl(n), n ? (Z?.classList.add("veditor-vim-normal"), Z?.classList.remove("veditor-vim-insert"), Sl(e)) : Z?.classList.remove("veditor-vim-normal", "veditor-vim-insert"), e.focus(), n;
-}
 function ql() {
-	return wc(Q);
+	let e = pl(), t = gl();
+	if (!e || !t) return Tc($);
+	let n = !Tc($);
+	Ec($, n);
+	let r = Q ? wl(Q, $) : [];
+	return e.dispatch({ effects: [t.vim.reconfigure(n ? ma() : []), t.cua.reconfigure(n ? [] : r)] }), Tl(n), n ? (Q?.classList.add("veditor-vim-normal"), Q?.classList.remove("veditor-vim-insert"), Cl(e)) : Q?.classList.remove("veditor-vim-normal", "veditor-vim-insert"), e.focus(), n;
 }
-async function Jl() {
-	return gl();
+function Jl() {
+	return Tc($);
 }
-function Yl(e) {
-	let t = ml();
-	t && Z && El(e ?? !1, Z, t);
+async function Yl() {
+	return _l();
+}
+function Xl(e) {
+	let t = hl();
+	t && Q && Dl(e ?? !1, Q, t);
 }
 // src/vim-input.ts
-function Xl(e, t) {
+function Zl(e, t) {
 	let n = document.createElement("div");
 	n.className = "vim-input", e.appendChild(n);
-	let r = t?.storagePrefix ?? "veditor", i = wc(r), a = new c(), o = D.updateListener.of((e) => {
+	let r = t?.storagePrefix ?? "veditor", i = Tc(r), a = new c(), o = D.updateListener.of((e) => {
 		e.docChanged && t?.onChange?.(e.state.doc.toString());
 	}), s = we.transactionFilter.of((e) => e.newDoc.lines > 1 ? {
 		...e,
@@ -11586,7 +11610,7 @@ function Xl(e, t) {
 	q.map("jk", "<Esc>", "insert"), q.setOption("insertModeEscKeysTimeout", 750);
 	let l = [
 		a.of(i ? ma() : []),
-		bc,
+		xc,
 		o,
 		s,
 		D.theme({
@@ -11643,7 +11667,7 @@ function Xl(e, t) {
 			} });
 		},
 		focus() {
-			if (d.focus(), t?.initialInsert && wc(r)) {
+			if (d.focus(), t?.initialInsert && Tc(r)) {
 				let e = ha(d);
 				e && q.handleKey(e, "i", "mapping");
 			}
@@ -11655,51 +11679,51 @@ function Xl(e, t) {
 	};
 }
 // src/logging.ts
-var Zl = "_app_debug_logs";
-function Ql() {
+var Ql = "_app_debug_logs";
+function $l() {
 	try {
-		let e = localStorage.getItem(Zl);
+		let e = localStorage.getItem(Ql);
 		return e ? JSON.parse(e) : [];
 	} catch {
 		return [];
 	}
 }
-function $l(e) {
+function eu(e) {
 	try {
 		let t = e.slice(-1e3);
-		localStorage.setItem(Zl, JSON.stringify(t));
+		localStorage.setItem(Ql, JSON.stringify(t));
 	} catch {}
 }
-function eu(e, t) {
+function tu(e, t) {
 	let n = {
 		timestamp: (/* @__PURE__ */ new Date()).toISOString(),
 		level: e,
 		message: t
-	}, r = Ql();
-	r.push(n), $l(r), console[e === "warn" ? "warn" : e === "error" ? "error" : "log"](`[${e.toUpperCase()}] ${t}`);
-}
-function tu(e) {
-	eu("error", e);
+	}, r = $l();
+	r.push(n), eu(r), console[e === "warn" ? "warn" : e === "error" ? "error" : "log"](`[${e.toUpperCase()}] ${t}`);
 }
 function nu(e) {
-	eu("warn", e);
+	tu("error", e);
 }
 function ru(e) {
-	eu("info", e);
+	tu("warn", e);
 }
 function iu(e) {
-	eu("debug", e);
+	tu("info", e);
 }
-function au() {
-	let e = Ql();
-	return e.length === 0 ? "(no logs)" : e.map((e) => `[${new Date(e.timestamp).toLocaleTimeString()}] ${e.level.toUpperCase()}: ${e.message}`).join("\n");
+function au(e) {
+	tu("debug", e);
 }
 function ou() {
-	try {
-		localStorage.removeItem(Zl);
-	} catch {}
+	let e = $l();
+	return e.length === 0 ? "(no logs)" : e.map((e) => `[${new Date(e.timestamp).toLocaleTimeString()}] ${e.level.toUpperCase()}: ${e.message}`).join("\n");
 }
 function su() {
+	try {
+		localStorage.removeItem(Ql);
+	} catch {}
+}
+function cu() {
 	let e = document.createElement("div");
 	e.id = "log-viewer-modal", e.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    right: 0;\n    bottom: 0;\n    background: rgba(0, 0, 0, 0.7);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    z-index: 10000;\n  ";
 	let t = document.createElement("div");
@@ -11709,22 +11733,22 @@ function su() {
 	let r = document.createElement("button");
 	r.textContent = "×", r.style.cssText = "\n    background: none;\n    border: none;\n    color: #e0e0e0;\n    font-size: 20px;\n    cursor: pointer;\n    padding: 0;\n    width: 30px;\n    height: 30px;\n  ", r.addEventListener("click", () => e.remove()), n.appendChild(r);
 	let i = document.createElement("textarea");
-	i.readOnly = !0, i.value = au(), i.style.cssText = "\n    flex: 1;\n    padding: 10px;\n    background: #1e1e1e;\n    color: #e0e0e0;\n    border: none;\n    font-family: monospace;\n    font-size: 12px;\n    resize: none;\n    overflow: auto;\n  ", i.scrollTop = i.scrollHeight;
+	i.readOnly = !0, i.value = ou(), i.style.cssText = "\n    flex: 1;\n    padding: 10px;\n    background: #1e1e1e;\n    color: #e0e0e0;\n    border: none;\n    font-family: monospace;\n    font-size: 12px;\n    resize: none;\n    overflow: auto;\n  ", i.scrollTop = i.scrollHeight;
 	let a = document.createElement("div");
 	a.style.cssText = "\n    padding: 10px;\n    border-top: 1px solid #444;\n    display: flex;\n    gap: 10px;\n    justify-content: flex-end;\n  ";
 	let o = document.createElement("button");
 	o.textContent = "Clear Logs", o.style.cssText = "\n    padding: 6px 12px;\n    background: #d32f2f;\n    color: white;\n    border: none;\n    border-radius: 4px;\n    cursor: pointer;\n    font-size: 12px;\n  ", o.addEventListener("click", () => {
-		ou(), i.value = "(no logs)";
+		su(), i.value = "(no logs)";
 	}), a.appendChild(o);
 	let s = document.createElement("button");
 	return s.textContent = "Refresh", s.style.cssText = "\n    padding: 6px 12px;\n    background: #1976d2;\n    color: white;\n    border: none;\n    border-radius: 4px;\n    cursor: pointer;\n    font-size: 12px;\n  ", s.addEventListener("click", () => {
-		i.value = au(), i.scrollTop = i.scrollHeight;
+		i.value = ou(), i.scrollTop = i.scrollHeight;
 	}), a.appendChild(s), t.appendChild(n), t.appendChild(i), t.appendChild(a), e.appendChild(t), e.addEventListener("click", (t) => {
 		t.target === e && e.remove();
 	}), e;
 }
 // src/index.ts
-var cu = "0.47.0";
-export { cu as VERSION, ou as clearLogs, Il as createEditor, su as createLogViewer, Xl as createVimInput, Ul as destroyEditor, Gl as executeExCommand, Wl as exitInsertMode, Hl as focusEditor, Ac as getAutoSaveMs, zl as getEditorContent, au as getFormattedLogs, Sc as hashTarget, Ll as insertAtCursor, Rl as insertLineBelowCursor, Bl as isEditorDirty, ql as isVimMode, iu as logDebug, tu as logError, ru as logInfo, nu as logWarn, Yl as requestQuit, Jl as requestSave, Vl as setEditorContent, Kl as toggleVimMode };
+var lu = "0.48.0";
+export { lu as VERSION, su as clearLogs, Ll as createEditor, cu as createLogViewer, Zl as createVimInput, Wl as destroyEditor, Kl as executeExCommand, Gl as exitInsertMode, Ul as focusEditor, jc as getAutoSaveMs, Bl as getEditorContent, ou as getFormattedLogs, Cc as hashTarget, Rl as insertAtCursor, zl as insertLineBelowCursor, Vl as isEditorDirty, Jl as isVimMode, au as logDebug, nu as logError, iu as logInfo, ru as logWarn, Xl as requestQuit, Yl as requestSave, Hl as setEditorContent, ql as toggleVimMode };
 
 //# sourceMappingURL=veditor.js.map
