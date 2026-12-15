@@ -471,6 +471,7 @@ function showHelpOverlay(extraSections: HelpSection[]): void {
         ['u', 'Quit buffer (same as :q)'],
         ['gx', 'Open URL under cursor in new tab'],
         ['jk', 'Exit insert mode'],
+        ['Q{reg} / q', 'Record a macro into {reg} / stop recording'],
       ],
     },
     {
@@ -749,6 +750,16 @@ function registerExCommands(): void {
     if (url) window.open(url, hashTarget(url));
   });
   Vim.mapCommand('gx', 'action', 'veditor_gx', {}, { context: 'normal' });
+
+  // Macro recording moves from q to Q, so a stray q can't start it
+  // (notehub.web#6). codemirror-vim stops a recording on a hard-coded q
+  // before any keymap lookup, so q still ends one. A bare q otherwise does
+  // nothing: a full match on 'q' beats the partial match on 'q<register>'.
+  Vim.defineAction('veditor_nop', () => {});
+  for (const context of ['normal', 'visual']) {
+    Vim.mapCommand('Q<register>', 'action', 'enterMacroRecordMode', {}, { context });
+    Vim.mapCommand('q', 'action', 'veditor_nop', {}, { context });
+  }
 }
 
 // ---------------------------------------------------------------------------
